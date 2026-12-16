@@ -6,7 +6,9 @@ Reproduction kit for the image and video experiments in [MTEB #5363](https://git
 
 ## Reproduce the discussion table on CPU
 
-From the repository root, use Python 3.12. Once the analysis dependencies are installed, this path runs offline.
+On macOS or Linux with Python 3.12, run **`sh reproduce.sh`** from the repository root. It creates a local environment, installs the pinned analysis stack on first use and writes the verified tables and figures to `runs/replay/`. Subsequent runs with unchanged requirements work offline.
+
+To manage the environment yourself, run these steps.
 
 ```sh
 python3.12 -m venv .venv

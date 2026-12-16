@@ -1,0 +1,10 @@
+model,task,n,truncated,base_rank_drift
+clip,flickr,5000,1,0
+gemma,flickr,5000,0,0
+qwen,flickr,5000,0,0
+clip,coco,24809,0,0
+gemma,coco,24809,0,0
+qwen,coco,24809,0,0
+clip,mars,2247,14,0
+gemma,mars,2247,0,0
+qwen,mars,2247,0,0

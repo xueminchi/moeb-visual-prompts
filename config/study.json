@@ -1,0 +1,164 @@
+{
+  "commit": "2e81bd717a2cfb77d0bd4ad577954bcf49c24887",
+  "models": {
+    "gemma": {
+      "id": "google/embeddinggemma-2",
+      "revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+      "dimensions": 768
+    },
+    "clip": {
+      "id": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "dimensions": 512
+    },
+    "nano": {
+      "id": "jinaai/jina-embeddings-v5-omni-nano",
+      "revision": "2b230c93c996e091a45b95af4e3315dd07605ee3",
+      "dimensions": 768
+    },
+    "small": {
+      "id": "jinaai/jina-embeddings-v5-omni-small",
+      "revision": "dfdcc361ec47c69a5afcd81e4bd148abb9d0568e",
+      "dimensions": 1024
+    },
+    "qwen": {
+      "id": "Qwen/Qwen3-VL-Embedding-2B",
+      "revision": "9f2f7e710d6d81056aa5c0a4f04764fec6bb7bda",
+      "dimensions": 2048
+    }
+  },
+  "jina": {
+    "D": [
+      "retrieval",
+      "Query: "
+    ],
+    "no_prefix": [
+      "retrieval",
+      ""
+    ],
+    "matching": [
+      "text-matching",
+      "Query: "
+    ],
+    "both": [
+      "text-matching",
+      ""
+    ],
+    "D_repeat": [
+      "retrieval",
+      "Query: "
+    ]
+  },
+  "tasks": {
+    "flickr": {
+      "id": "Flickr30kT2IRetrieval",
+      "revision": "e819702b287bfbe084e129a61f308a802b7c108e",
+      "dataset": "mteb/flickr30kt2i",
+      "split": "test",
+      "n_queries": 5000,
+      "n_documents": 1000,
+      "modality": "text_to_image",
+      "source": "mteb/tasks/retrieval/eng/flickr30k_t2i_retrieval.py",
+      "P1": "Find an image that matches the given caption."
+    },
+    "coco": {
+      "id": "MSCOCOT2IRetrieval",
+      "revision": "8dfc4d250094f4e241bcb93211d6c5fbc99bb0bd",
+      "dataset": "mteb/mbeir_mscoco_task0",
+      "split": "test",
+      "n_queries": 24809,
+      "n_documents": 5000,
+      "modality": "text_to_image",
+      "source": "mteb/tasks/retrieval/eng/mscoco_t2i_retrieval.py",
+      "P1": "Identify the image showcasing the described everyday scene."
+    },
+    "mars": {
+      "id": "MarsVLPairsT2IRetrieval",
+      "revision": "f0084ab0ba2f584b15dc72a82502b38ee490f58d",
+      "dataset": "Cerru02/Mars-VL-Pairs-MTEB",
+      "split": "test",
+      "n_queries": 2247,
+      "n_documents": 2247,
+      "modality": "text_to_image",
+      "source": "mteb/tasks/retrieval/eng/mars_vl_pairs.py",
+      "P1": "Retrieve the Mars image that matches this scientific description."
+    },
+    "vatex": {
+      "id": "VATEXT2VRetrieval.v2",
+      "revision": "b7ec075d006c825f6ec497318d93ce225880a07e",
+      "dataset": "mteb/VATEX_test_1k",
+      "split": "test",
+      "n_queries": 977,
+      "n_documents": 977,
+      "modality": "text_to_video",
+      "source": "mteb/tasks/retrieval/eng/vatex_retrieval.py",
+      "P1": "Find the video clip that matches the given caption."
+    },
+    "msrvtt": {
+      "id": "MSRVTTT2V",
+      "revision": "4661603cee25c1fd370e5478a2953203cf37155b",
+      "dataset": "mteb/MSR-VTT",
+      "split": "test",
+      "n_queries": 879,
+      "n_documents": 879,
+      "modality": "text_to_video",
+      "source": "mteb/tasks/retrieval/eng/msr_vtt.py",
+      "P1": "Find the video clip that matches the given caption."
+    },
+    "msvd": {
+      "id": "MSVDT2VRetrieval",
+      "revision": "177cefe5957363d1617f0427fcfa00ff0b0d7da8",
+      "dataset": "mteb/MSVD",
+      "split": "test",
+      "n_queries": 660,
+      "n_documents": 660,
+      "modality": "text_to_video",
+      "source": "mteb/tasks/retrieval/eng/msvd_t2v_retrieval.py",
+      "P1": "Find the video clip that matches the given caption."
+    }
+  },
+  "video": {
+    "audio": false,
+    "gemma": "1 fps, up to 56 frames",
+    "jina": "32 frames",
+    "qwen": "1 fps, min_frames=4, max_frames=64"
+  },
+  "query_batch_size": {
+    "qwen": 64,
+    "gemma": 32
+  },
+  "sampling": {
+    "seed": 5363,
+    "pilot_clusters_per_task": 32,
+    "bootstrap_replicates": 10000
+  },
+  "partitions": {
+    "small-vatex": 7,
+    "small-flickr": 1,
+    "nano-vatex": 3,
+    "nano-flickr": 1,
+    "gemma-vatex": 2,
+    "gemma-flickr": 1,
+    "clip-flickr": 1,
+    "small-coco": 5,
+    "small-msvd": 3,
+    "small-mars": 3,
+    "small-msrvtt": 5,
+    "nano-coco": 3,
+    "nano-mars": 1,
+    "nano-msvd": 2,
+    "nano-msrvtt": 2,
+    "gemma-coco": 2,
+    "gemma-msvd": 1,
+    "gemma-msrvtt": 2,
+    "gemma-mars": 1,
+    "clip-coco": 1,
+    "clip-mars": 1,
+    "qwen-flickr": 1,
+    "qwen-vatex": 2,
+    "qwen-coco": 4,
+    "qwen-mars": 1,
+    "qwen-msvd": 2,
+    "qwen-msrvtt": 2
+  }
+}

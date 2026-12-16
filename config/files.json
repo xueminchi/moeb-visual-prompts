@@ -1,0 +1,420 @@
+{
+  "flickr": {
+    "corpus/corpus-00000-of-00001.parquet": [
+      39834331,
+      "ae65cca5561d68c305d6d8e2ee0980964f555a73ad24bd5a504c4e342113c24b"
+    ],
+    "qrels/test-00000-of-00001.parquet": [
+      41527,
+      "9a52f5390672770d6d9a506ac8d4b850df21e2a16805162baee0a5c440826beb"
+    ],
+    "query/test-00000-of-00001.parquet": [
+      213905,
+      "b4fec243cfae9154b3cea274f780a09041ac50dbdbb5dca3d6802d7743437643"
+    ]
+  },
+  "vatex": {
+    "data/test-00000-of-00005.parquet": [
+      467787350,
+      "bfe6192c81a82a2e8d857ae5669f7e40bcdc7b5f7dcf64bf7010799c92b1d200"
+    ],
+    "data/test-00001-of-00005.parquet": [
+      415745252,
+      "d318d99887bae8c645443dccb92cdc417d20280570744c13260292a6c7db9f08"
+    ],
+    "data/test-00002-of-00005.parquet": [
+      464299115,
+      "13d12bacea19b78094284ca0043cd1558ba63bdcd894cfea32ad7a07bcfe87f7"
+    ],
+    "data/test-00003-of-00005.parquet": [
+      425018765,
+      "2e79d1de36df61ed67004a16c9852c7c7cdf24ba3c762be5972cd222d5c296f1"
+    ],
+    "data/test-00004-of-00005.parquet": [
+      441855529,
+      "f5af8dba4963604904aa368328563f8946e90824deb91493b5af815484744429"
+    ]
+  },
+  "gemma": {
+    "1_Pooling/config.json": [
+      90,
+      "2730fc1de168630e474c4066987f46d091de2189"
+    ],
+    "2_Normalize/config.json": [
+      97,
+      "8babba92405167e8718211dc51f44fb117e423e4"
+    ],
+    "chat_template.jinja": [
+      1016,
+      "8df4ab8961aa08b66b470c5adbdc51374aabb63b"
+    ],
+    "config.json": [
+      4455,
+      "dc524b2cbef566d66d8533c67dc68a6a8f5d340a"
+    ],
+    "config_sentence_transformers.json": [
+      1565,
+      "ba7dd4d5481cbaf271d5e8d1ad4271c5a45d2fd7"
+    ],
+    "model.safetensors": [
+      1488915288,
+      "197a32965d4b1105faf060417baa899e193fb73cd401f42ec9295234d5553d79"
+    ],
+    "modules.json": [
+      413,
+      "1ab20c8ab29b8338488b415e5c09af14b742fe3d"
+    ],
+    "preprocessor_config.json": [
+      511,
+      "4adff307a29874c969eda7edb5d3f07faaef879d"
+    ],
+    "processor_config.json": [
+      1788,
+      "63043a5a2fd2e25a2fc5336fcdaf24e515d12289"
+    ],
+    "sentence_bert_config.json": [
+      747,
+      "b3b98f8308641875fca1e4ddbfae5f38996bb54f"
+    ],
+    "tokenizer.json": [
+      32170510,
+      "4d777ef5bdc1aa36227abdfb77c3e49e7b9c892d16e1b6bda41c393504828be4"
+    ],
+    "tokenizer.model": [
+      4689013,
+      "e594c8a90eb08d8bda498ff4747977dc827ae0c3c56b5c0d41a605a22d02ef03"
+    ],
+    "tokenizer_config.json": [
+      1599,
+      "a9afd12fb3ca2c418fd405320ace85ad46748d03"
+    ]
+  },
+  "clip": {
+    "config.json": [
+      4186,
+      "a2a88b96561196777ca173b15309ea859f4d2ce0"
+    ],
+    "merges.txt": [
+      524657,
+      "bbfec752c9a675946c6dce106def6f35c882dcc2"
+    ],
+    "preprocessor_config.json": [
+      316,
+      "5a12a1eb250987a4eee0e3e7d7338c4b22724be1"
+    ],
+    "pytorch_model.bin": [
+      605247071,
+      "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+    ],
+    "special_tokens_map.json": [
+      389,
+      "9bfb42aa97dcd61e89f279ccaee988bccb4fabae"
+    ],
+    "tokenizer.json": [
+      2224041,
+      "564c0ebd5ce29c4ee4864004aee693deadd3128c"
+    ],
+    "tokenizer_config.json": [
+      592,
+      "4fdaf6842dd5a725b940c92b6b692490ce59d548"
+    ],
+    "vocab.json": [
+      862328,
+      "182766ce89b439768edadda342519f33802f5364"
+    ]
+  },
+  "nano": {
+    "adapters/classification/adapter_config.json": [
+      883,
+      "10cd51e97069be8fa5150eef8f7fcd01f9b14697"
+    ],
+    "adapters/classification/adapter_model.safetensors": [
+      13589512,
+      "13c8389381221af49bbe1d40231f50b28e354c901af57e6b1a1b3a6ec34f42b2"
+    ],
+    "adapters/clustering/adapter_config.json": [
+      882,
+      "b075223cbdcba90e12aacfbb9d9e4f04c5a55f51"
+    ],
+    "adapters/clustering/adapter_model.safetensors": [
+      13589512,
+      "030822246d646a74a9886410eddcc80c663384bcaeacd31a869a523f35268c5f"
+    ],
+    "adapters/retrieval/adapter_config.json": [
+      882,
+      "b39dafa86f25d5fdac4d304dd7151f8272cae1c2"
+    ],
+    "adapters/retrieval/adapter_model.safetensors": [
+      13589512,
+      "9c2b4bd34101afd04833c5626958724e7587c292ffc6564788cfa10af89a2157"
+    ],
+    "adapters/text-matching/adapter_config.json": [
+      882,
+      "c705f107fd007f72bf69acfeae58c9f1afc1ff7e"
+    ],
+    "adapters/text-matching/adapter_model.safetensors": [
+      13589512,
+      "24bb801dbc7e565e9a64e12ef0049fc2631c381f50a215a83cf90fe0ccba2e0e"
+    ],
+    "chat_template.jinja": [
+      7755,
+      "0ef09f214eaa6d9bca297988afc1454b5827b2c7"
+    ],
+    "config.json": [
+      2415,
+      "d70667fcd7684b30bcbf02416f50b0150f0c7b29"
+    ],
+    "config_sentence_transformers.json": [
+      141,
+      "583828d9791e3c5e85bf647583133540762eb3e1"
+    ],
+    "custom_st.py": [
+      41741,
+      "5defe77949336d7fc3c7a5788ca39350b94bb67f"
+    ],
+    "model.safetensors": [
+      1972058984,
+      "1b25867d693db0304d5030b8d6ba833b3bc371dc002b2559e49524e0ea405b4b"
+    ],
+    "modeling_jina_embeddings_v5_omni.py": [
+      26376,
+      "e4e32e31b8657a7a4d51530cfdf6f36367408ca8"
+    ],
+    "modeling_llava_eurobert_audio.py": [
+      16471,
+      "30d4f8ee5101d1097df9d6111bcea11485320e7c"
+    ],
+    "modules.json": [
+      104,
+      "3559296c0b4495aedd78440d1efd2c8dfa901332"
+    ],
+    "preprocessor_config.json": [
+      417,
+      "98b75c4fa644ef60b408207cc10dec01e597a832"
+    ],
+    "processing_llava_eurobert.py": [
+      2146,
+      "4f00f0b49464d835f01d2dff4e43e8bb0dac321f"
+    ],
+    "processor_config.json": [
+      1444,
+      "164c7da7106d466864a0209fbbca7b803420141a"
+    ],
+    "tokenizer.json": [
+      17211089,
+      "b8135ff0f019acbce7c4b93d1fb24cb8325b5fb0d76c57bbde8101a73cba7fa9"
+    ],
+    "tokenizer_config.json": [
+      624,
+      "befb7f1fb570b97b551934b7d2b356d6566f7813"
+    ],
+    "video_preprocessor_config.json": [
+      473,
+      "43b752cf7e5acdba7be0292b6db52ad08b5d677f"
+    ],
+    "vllm_jina_v5_omni.py": [
+      7161,
+      "ec255df9e6fc21ac7418b4de3cbd931896713bbf"
+    ],
+    "vllm_llava_eurobert_audio.py": [
+      34341,
+      "7951beb5e4db36ba3ce439269ab0045859c9563c"
+    ]
+  },
+  "small": {
+    "adapters/classification/adapter_config.json": [
+      884,
+      "b7585df9034981738754f8904010a193d9b29231"
+    ],
+    "adapters/classification/adapter_model.safetensors": [
+      40426056,
+      "7a4a2c03a0162f72851f92da8e845a093908b6306df1ba0ac8510e16f32fbf41"
+    ],
+    "adapters/clustering/adapter_config.json": [
+      883,
+      "14d527bb8d427e72f53c151d3e7fe03c3f9b3651"
+    ],
+    "adapters/clustering/adapter_model.safetensors": [
+      40426056,
+      "48c11c24755b0f99d9eca37cbf14e9f9bab873399972d6a2a6324bb85f18b107"
+    ],
+    "adapters/retrieval/adapter_config.json": [
+      883,
+      "297dd35f8b6d797b61f06cfa780385cc1044bcaa"
+    ],
+    "adapters/retrieval/adapter_model.safetensors": [
+      40426056,
+      "7d180ecf335b3b527007209cf1978458b53031da2ac2e4f5a674b7cf478d97f8"
+    ],
+    "adapters/text-matching/adapter_config.json": [
+      883,
+      "33de81d6aee52e63c5d924ee6f8ce80564452b2f"
+    ],
+    "adapters/text-matching/adapter_model.safetensors": [
+      40426056,
+      "a52850402728451e135f91f41365bdc9d085104da265e585c19f598cc8309a9b"
+    ],
+    "chat_template.jinja": [
+      7755,
+      "0ef09f214eaa6d9bca297988afc1454b5827b2c7"
+    ],
+    "config.json": [
+      2418,
+      "d0d2616a9ac26550e34f5e62291ca7924881fb2b"
+    ],
+    "config_sentence_transformers.json": [
+      141,
+      "583828d9791e3c5e85bf647583133540762eb3e1"
+    ],
+    "custom_st.py": [
+      41707,
+      "0258e5e81f9a8cf5f6604a6504003e34977340b4"
+    ],
+    "model.safetensors": [
+      3252667112,
+      "2614c3dc9b0e81f66b4cf3bc8055c27a50c388b459960ed90947a5fe53c50244"
+    ],
+    "modeling_jina_embeddings_v5_omni.py": [
+      27844,
+      "c9af99ef53d2b6eea54913292632d80c7ee00bbe"
+    ],
+    "modules.json": [
+      105,
+      "17a148cf807b734d22782eca9fcd5aab081e051b"
+    ],
+    "preprocessor_config.json": [
+      431,
+      "8bf045671939209006727e1619690ab8cd5eed9f"
+    ],
+    "processor_config.json": [
+      1191,
+      "33818c7f9e991ad735fd240209f4fa73e6c28c50"
+    ],
+    "tokenizer.json": [
+      11423488,
+      "7bbf567d9e053a72f0bd8ea475e672d10d537578f6adb521ab42da2badfa8bef"
+    ],
+    "tokenizer_config.json": [
+      389,
+      "69f9c03c3464c3fd9caef80ccebffb21270b1412"
+    ],
+    "video_preprocessor_config.json": [
+      473,
+      "43b752cf7e5acdba7be0292b6db52ad08b5d677f"
+    ],
+    "vllm_jina_v5_omni.py": [
+      7607,
+      "13c1efd5958f0c04da5cf96e13d77af0a6bac413"
+    ],
+    "vllm_qwen3vl_audio.py": [
+      35804,
+      "00ad09c2a34f49c48bec8f4ef406c07e73d7a326"
+    ]
+  },
+  "coco": {
+    "corpus-00000-of-00001.parquet": [
+      85085900,
+      "ba4ae32992f004bf8769495a7e97ec1f94036412c2c3c530c6c4f002cb8a02d0"
+    ],
+    "qrels-00000-of-00001.parquet": [
+      206363,
+      "cc1c812ced0490254f0955386c917b665bca07b974792957aeec20b2e78df3ce"
+    ],
+    "query-00000-of-00001.parquet": [
+      884806,
+      "9c9cc9aa1de9dabe1655c15412a8d0c2cdd6741a8766cb2ce77e2a0fbf34781d"
+    ]
+  },
+  "mars": {
+    "data/test-00000-of-00001.parquet": [
+      573800373,
+      "acbda4ba3808c24e94ffd49dbb8d64502332e03de22e90fe7842f145a261f5d3"
+    ]
+  },
+  "msrvtt": {
+    "data/test-00000-of-00003.parquet": [
+      353781604,
+      "d463d42bfb63cea706e6c45d39476701b40ee6d8982cf2a264dfae76b84d59de"
+    ],
+    "data/test-00001-of-00003.parquet": [
+      356171064,
+      "1a8ef73ff81d70a87c357f2db891c2add31d17c959b6576f91c9dd82047c6f25"
+    ],
+    "data/test-00002-of-00003.parquet": [
+      346911971,
+      "487694fd17e33d3f8a20c983efb0bbdee63baa9cd8cc33e0a10ee9077dc1a514"
+    ]
+  },
+  "msvd": {
+    "data/test-00000-of-00002.parquet": [
+      321115472,
+      "ef6d0d679579a6a48031f9931301b2e0b12e767dc799386e75cacb112978902a"
+    ],
+    "data/test-00001-of-00002.parquet": [
+      314891804,
+      "4975f9d41748756c77f04679e3267ebde9468dca52e6dfbff978ee32983d6264"
+    ]
+  },
+  "qwen": {
+    "added_tokens.json": [
+      707,
+      "b54f9135e44c1e81047e8d05cb027af8bc039eed"
+    ],
+    "chat_template.jinja": [
+      5519,
+      "a0b161f8af53a32ce7e659103babce500990a863"
+    ],
+    "config.json": [
+      1570,
+      "e426469143f8255335f039fa32c959584558d1cc"
+    ],
+    "config_sentence_transformers.json": [
+      238,
+      "45201cb7fdb6b2546b0887a0f4f29d01df334ca4"
+    ],
+    "merges.txt": [
+      1671853,
+      "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+    ],
+    "model.safetensors": [
+      4255140312,
+      "c73fa9caeddeb3ff831d46c085a7a5708343248ca777e90f2d486964464509c1"
+    ],
+    "modules.json": [
+      429,
+      "0de5a64717df8bf17171bd792d02296e76b83c06"
+    ],
+    "preprocessor_config.json": [
+      783,
+      "0dfe4c69669474dcbc3a9cb2880759b51c888973"
+    ],
+    "sentence_bert_config.json": [
+      770,
+      "17ab6283e805090588f5c045177996d0140ac267"
+    ],
+    "special_tokens_map.json": [
+      613,
+      "ac23c0aaa2434523c494330aeb79c58395378103"
+    ],
+    "tokenizer.json": [
+      11423705,
+      "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+    ],
+    "tokenizer_config.json": [
+      5404,
+      "1d4fba2de0e94e8f97e08927cfb7d084160c2880"
+    ],
+    "video_preprocessor_config.json": [
+      817,
+      "e32b1d90356f74457edbfca27aa1e121dab7cdc7"
+    ],
+    "vocab.json": [
+      2776833,
+      "4783fe10ac3adce15ac8f358ef5462739852c569"
+    ],
+    "1_Pooling/config.json": [
+      96,
+      "4a43bdd1fde87716f74fb5e1c7324b933288b93b"
+    ]
+  }
+}

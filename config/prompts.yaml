@@ -1,0 +1,78 @@
+Flickr30kT2IRetrieval:
+  P1: Find an image that matches the given caption.
+  P2: Retrieve an image that matches the given caption.
+  P3: Given the caption, find a matching image.
+  P4: Which image best matches this caption?
+  P5: Locate an image that matches the given caption.
+  P6: Select an image that matches the given caption.
+  P7: Please find an image that matches the given caption.
+  P8: Please retrieve an image that matches the given caption.
+  P0: ''
+  G: Represent the user's input.
+  D_gemma: search result
+  D_qwen: Find an image that matches the given caption.
+VATEXT2VRetrieval.v2:
+  P1: Find the video clip that matches the given caption.
+  P2: Retrieve the video clip that matches the given caption.
+  P3: Given the caption, find the matching video clip.
+  P4: Which video clip best matches this caption?
+  P5: Locate the video clip that matches the given caption.
+  P6: Select the video clip that matches the given caption.
+  P7: Please find the video clip that matches the given caption.
+  P8: Please retrieve the video clip that matches the given caption.
+  P0: ''
+  G: Represent the user's input.
+  D_gemma: search result
+  D_qwen: Find the video clip that matches the given caption.
+MSCOCOT2IRetrieval:
+  P1: Identify the image showcasing the described everyday scene.
+  P2: Retrieve the image showcasing the described everyday scene.
+  P3: Given the description of an everyday scene, identify a matching image.
+  P4: Which image best matches this description of an everyday scene?
+  P5: Locate the image showcasing the described everyday scene.
+  P6: Select the image showcasing the described everyday scene.
+  P7: Please identify the image showcasing the described everyday scene.
+  P8: Please retrieve the image showcasing the described everyday scene.
+  P0: ''
+  G: Represent the user's input.
+  D_gemma: search result
+  D_qwen: Identify the image showcasing the described everyday scene.
+MarsVLPairsT2IRetrieval:
+  P1: Retrieve the Mars image that matches this scientific description.
+  P2: Find the Mars image that matches this scientific description.
+  P3: Given this scientific description, retrieve the matching Mars image.
+  P4: Which Mars image best matches this scientific description?
+  P5: Locate the Mars image that matches this scientific description.
+  P6: Select the Mars image that matches this scientific description.
+  P7: Please retrieve the Mars image that matches this scientific description.
+  P8: Please find the Mars image that matches this scientific description.
+  P0: ''
+  G: Represent the user's input.
+  D_gemma: search result
+  D_qwen: Retrieve the Mars image that matches this scientific description.
+MSVDT2VRetrieval:
+  P1: Find the video clip that matches the given caption.
+  P2: Retrieve the video clip that matches the given caption.
+  P3: Given the caption, find the matching video clip.
+  P4: Which video clip best matches this caption?
+  P5: Locate the video clip that matches the given caption.
+  P6: Select the video clip that matches the given caption.
+  P7: Please find the video clip that matches the given caption.
+  P8: Please retrieve the video clip that matches the given caption.
+  P0: ''
+  G: Represent the user's input.
+  D_gemma: search result
+  D_qwen: Find the video clip that matches the given caption.
+MSRVTTT2V:
+  P1: Find the video clip that matches the given caption.
+  P2: Retrieve the video clip that matches the given caption.
+  P3: Given the caption, find the matching video clip.
+  P4: Which video clip best matches this caption?
+  P5: Locate the video clip that matches the given caption.
+  P6: Select the video clip that matches the given caption.
+  P7: Please find the video clip that matches the given caption.
+  P8: Please retrieve the video clip that matches the given caption.
+  P0: ''
+  G: Represent the user's input.
+  D_gemma: search result
+  D_qwen: Find the video clip that matches the given caption.

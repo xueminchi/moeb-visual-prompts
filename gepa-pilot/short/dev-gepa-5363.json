@@ -1,0 +1,219 @@
+{
+  "pool": [
+    "search result",
+    "source image",
+    "find matching image",
+    "gold image",
+    "nearest gold image",
+    "closest gold",
+    "source match",
+    "source similarity",
+    "exact visual match",
+    "temporal source",
+    "visual query match",
+    "closest visual"
+  ],
+  "mutations": [
+    {
+      "parent": "search result",
+      "child": "source image",
+      "attempts": 1,
+      "mean_score": 0.9591,
+      "misses": 0
+    },
+    {
+      "parent": "search result",
+      "child": "find matching image",
+      "attempts": 1,
+      "mean_score": 0.837,
+      "misses": 1
+    },
+    {
+      "parent": "search result",
+      "child": "gold image",
+      "attempts": 2,
+      "mean_score": 0.9035,
+      "misses": 1
+    },
+    {
+      "parent": "search result",
+      "child": "nearest gold image",
+      "attempts": 1,
+      "mean_score": 0.9238,
+      "misses": 0
+    },
+    {
+      "parent": "search result",
+      "child": "closest gold",
+      "attempts": 2,
+      "mean_score": 0.9591,
+      "misses": 0
+    },
+    {
+      "parent": "search result",
+      "child": "source match",
+      "attempts": 1,
+      "mean_score": 0.8787,
+      "misses": 1
+    },
+    {
+      "parent": "source match",
+      "child": "source similarity",
+      "attempts": 1,
+      "mean_score": 0.8095,
+      "misses": 1
+    },
+    {
+      "parent": "source match",
+      "child": "exact visual match",
+      "attempts": 1,
+      "mean_score": 0.9693,
+      "misses": 0
+    },
+    {
+      "parent": "search result",
+      "child": "temporal source",
+      "attempts": 1,
+      "mean_score": 0.8736,
+      "misses": 1
+    },
+    {
+      "parent": "source similarity",
+      "child": "visual query match",
+      "attempts": 1,
+      "mean_score": 0.8892,
+      "misses": 1
+    },
+    {
+      "parent": "visual query match",
+      "child": "closest visual",
+      "attempts": 2,
+      "mean_score": 0.9171,
+      "misses": 0
+    }
+  ],
+  "accepted": [
+    {
+      "instruction": "search result"
+    },
+    {
+      "instruction": "source match"
+    },
+    {
+      "instruction": "source similarity"
+    },
+    {
+      "instruction": "visual query match"
+    }
+  ],
+  "inner_scores": [
+    0.9088955045955712,
+    0.8926768891800352,
+    0.8817599056881614,
+    0.8921160264811544
+  ],
+  "parents": [
+    [
+      null
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "raw": "search result",
+  "metric_calls": 1728,
+  "generator_tokens": [
+    [
+      597,
+      13
+    ],
+    [
+      588,
+      12
+    ],
+    [
+      595,
+      12
+    ],
+    [
+      625,
+      11
+    ],
+    [
+      593,
+      14
+    ],
+    [
+      601,
+      10
+    ],
+    [
+      631,
+      17
+    ],
+    [
+      625,
+      12
+    ],
+    [
+      621,
+      12
+    ],
+    [
+      623,
+      25
+    ],
+    [
+      623,
+      14
+    ],
+    [
+      634,
+      14
+    ],
+    [
+      646,
+      19
+    ],
+    [
+      676,
+      16
+    ]
+  ],
+  "seed": 5363,
+  "train_means": {
+    "search result": 0.9024966958200431,
+    "source image": 0.8905406679016439,
+    "find matching image": 0.8773587285519585,
+    "gold image": 0.8826427580914241,
+    "nearest gold image": 0.8837961600605208,
+    "closest gold": 0.8793662347152122,
+    "source match": 0.886100420847544,
+    "source similarity": 0.8812831814877797,
+    "exact visual match": 0.8795284300589465,
+    "temporal source": 0.8741555713049464,
+    "visual query match": 0.887036946963345,
+    "closest visual": 0.8793971938335652
+  },
+  "dev_means": {
+    "search result": 0.9056411777438778,
+    "source image": 0.8916872611996005,
+    "find matching image": 0.8778494097588914,
+    "gold image": 0.8895588671019501,
+    "nearest gold image": 0.8889870092867178,
+    "closest gold": 0.8774508569782555,
+    "source match": 0.88978848161648,
+    "source similarity": 0.8857226411279066,
+    "exact visual match": 0.8825593402850322,
+    "temporal source": 0.8797759750320371,
+    "visual query match": 0.8890995639070016,
+    "closest visual": 0.882817278165258
+  },
+  "chosen": "search result"
+}

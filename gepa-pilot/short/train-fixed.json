@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "search result": 0.9024966958200431,
+    "image search": 0.90349995909628,
+    "image retrieval": 0.9039548980651234,
+    "photo search": 0.9019231523717145,
+    "visual search": 0.8971008034044401,
+    "image matching": 0.8889258580507085,
+    "caption matching": 0.8917042209840494,
+    "photograph retrieval": 0.8949428606915164,
+    "matching image": 0.8798178384673223,
+    "retrieval": 0.8946999023860838,
+    "image": 0.8985071569610497,
+    "image search result": 0.9019375797595752
+  },
+  "winner": "image retrieval"
+}

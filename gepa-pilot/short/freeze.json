@@ -1,0 +1,21 @@
+{
+  "arms": {
+    "default": "search result",
+    "simple": "search result",
+    "gepa5363": "search result",
+    "internal5363": "search result",
+    "alternative5363": "source image",
+    "gepa15363": "search result",
+    "internal15363": "search result",
+    "alternative15363": "search material",
+    "alternative_fixed": "image retrieval"
+  },
+  "inputs": {
+    "train-fixed.json": "333a55f5aa675011552882fa93412a8321c5ab78496ce107df4aeec272753c49",
+    "dev-fixed.json": "b082056ca69478a9b7c732716529ff0abc61967239b780085195d360551df231",
+    "dev-gepa-5363.json": "419bf49a289de5ae78bc8879ed5aca92092fc57b1d3cdda6e4afdb96ccfa582f",
+    "dev-gepa-15363.json": "ced10d9a83f33d9728f0eaa392a7a8f0085912f23f37bccc26f97071a8ff3892"
+  },
+  "split": "edb583a830b93a6826f258475c538788bf7074db49c6fbf79661203a098b610a",
+  "n": 5120
+}

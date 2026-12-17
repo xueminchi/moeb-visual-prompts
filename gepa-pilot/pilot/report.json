@@ -1,0 +1,122 @@
+{
+  "default": {
+    "prompt": "search result",
+    "ndcg10": 0.9012471162921029,
+    "top10_set_change_vs_default": 0.0,
+    "vs_default": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "vs_simple": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "simple": {
+    "prompt": "search result",
+    "ndcg10": 0.9012471162921029,
+    "top10_set_change_vs_default": 0.0,
+    "vs_default": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "vs_simple": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "gepa5363": {
+    "prompt": "search result",
+    "ndcg10": 0.9012471162921029,
+    "top10_set_change_vs_default": 0.0,
+    "vs_default": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "vs_simple": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "internal5363": {
+    "prompt": "search result",
+    "ndcg10": 0.9012471162921029,
+    "top10_set_change_vs_default": 0.0,
+    "vs_default": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "vs_simple": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "gepa15363": {
+    "prompt": "search result",
+    "ndcg10": 0.9012471162921029,
+    "top10_set_change_vs_default": 0.0,
+    "vs_default": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "vs_simple": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "internal15363": {
+    "prompt": "search result",
+    "ndcg10": 0.9012471162921029,
+    "top10_set_change_vs_default": 0.0,
+    "vs_default": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "vs_simple": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "empty": {
+    "prompt": "",
+    "ndcg10": 0.8852173438373462,
+    "top10_set_change_vs_default": 0.8162109375,
+    "vs_default": [
+      -0.016029772454756758,
+      -0.0192309918528922,
+      -0.012909476231523581
+    ],
+    "vs_simple": [
+      -0.016029772454756758,
+      -0.0192309918528922,
+      -0.012909476231523581
+    ]
+  },
+  "sentence": {
+    "prompt": "Find an image that matches the given caption.",
+    "ndcg10": 0.8942576970344998,
+    "top10_set_change_vs_default": 0.775,
+    "vs_default": [
+      -0.006989419257603135,
+      -0.009835155608385951,
+      -0.004226970743588252
+    ],
+    "vs_simple": [
+      -0.006989419257603135,
+      -0.009835155608385951,
+      -0.004226970743588252
+    ]
+  }
+}

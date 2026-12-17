@@ -1,0 +1,231 @@
+{
+  "pool": [
+    "search result",
+    "hard negative",
+    "task match",
+    "visual detail",
+    "search fine details",
+    "match gold image",
+    "margin boost",
+    "search material",
+    "visual focus",
+    "visual similarity",
+    "rank gold first",
+    "caption match"
+  ],
+  "mutations": [
+    {
+      "parent": "search result",
+      "child": "hard negative",
+      "attempts": 1,
+      "mean_score": 0.8677,
+      "misses": 1
+    },
+    {
+      "parent": "search result",
+      "child": "task match",
+      "attempts": 2,
+      "mean_score": 0.8378,
+      "misses": 1
+    },
+    {
+      "parent": "search result",
+      "child": "visual detail",
+      "attempts": 1,
+      "mean_score": 0.9578,
+      "misses": 0
+    },
+    {
+      "parent": "search result",
+      "child": "search fine details",
+      "attempts": 2,
+      "mean_score": 0.9539,
+      "misses": 0
+    },
+    {
+      "parent": "search fine details",
+      "child": "match gold image",
+      "attempts": 1,
+      "mean_score": 0.9089,
+      "misses": 0
+    },
+    {
+      "parent": "task match",
+      "child": "margin boost",
+      "attempts": 1,
+      "mean_score": 0.9174,
+      "misses": 0
+    },
+    {
+      "parent": "search result",
+      "child": "search material",
+      "attempts": 1,
+      "mean_score": 0.8945,
+      "misses": 0
+    },
+    {
+      "parent": "task match",
+      "child": "visual focus",
+      "attempts": 2,
+      "mean_score": 0.8839,
+      "misses": 1
+    },
+    {
+      "parent": "search result",
+      "child": "visual similarity",
+      "attempts": 1,
+      "mean_score": 0.9267,
+      "misses": 0
+    },
+    {
+      "parent": "search fine details",
+      "child": "rank gold first",
+      "attempts": 1,
+      "mean_score": 0.8931,
+      "misses": 1
+    },
+    {
+      "parent": "search result",
+      "child": "caption match",
+      "attempts": 4,
+      "mean_score": 0.8994,
+      "misses": 1
+    }
+  ],
+  "accepted": [
+    {
+      "instruction": "search result"
+    },
+    {
+      "instruction": "task match"
+    },
+    {
+      "instruction": "search fine details"
+    },
+    {
+      "instruction": "visual focus"
+    }
+  ],
+  "inner_scores": [
+    0.8942999025993517,
+    0.873263069800133,
+    0.891155125626391,
+    0.8864268630535919
+  ],
+  "parents": [
+    [
+      null
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "raw": "search result",
+  "metric_calls": 1728,
+  "generator_tokens": [
+    [
+      598,
+      10
+    ],
+    [
+      591,
+      5
+    ],
+    [
+      621,
+      14
+    ],
+    [
+      594,
+      13
+    ],
+    [
+      611,
+      21
+    ],
+    [
+      641,
+      17
+    ],
+    [
+      611,
+      13
+    ],
+    [
+      624,
+      11
+    ],
+    [
+      607,
+      24
+    ],
+    [
+      636,
+      6
+    ],
+    [
+      666,
+      31
+    ],
+    [
+      630,
+      19
+    ],
+    [
+      627,
+      17
+    ],
+    [
+      631,
+      11
+    ],
+    [
+      661,
+      13
+    ],
+    [
+      691,
+      20
+    ],
+    [
+      721,
+      11
+    ]
+  ],
+  "seed": 15363,
+  "train_means": {
+    "search result": 0.9024966958200431,
+    "hard negative": 0.8637510913705684,
+    "task match": 0.876278996627185,
+    "visual detail": 0.8876900977936147,
+    "search fine details": 0.9019512994245611,
+    "match gold image": 0.8806435241280968,
+    "margin boost": 0.8709572261111622,
+    "search material": 0.9061291370879945,
+    "visual focus": 0.8919544394534058,
+    "visual similarity": 0.8791691062198396,
+    "rank gold first": 0.8680687460833081,
+    "caption match": 0.8949988683024503
+  },
+  "dev_means": {
+    "search result": 0.9056411777438778,
+    "hard negative": 0.8580812805866215,
+    "task match": 0.8814810598302776,
+    "visual detail": 0.8919723567903266,
+    "search fine details": 0.8987238586343294,
+    "match gold image": 0.882875317621654,
+    "margin boost": 0.8716610656720158,
+    "search material": 0.9007169407148226,
+    "visual focus": 0.8912365868398119,
+    "visual similarity": 0.8858392315859445,
+    "rank gold first": 0.8643785032047266,
+    "caption match": 0.8955750331603224
+  },
+  "chosen": "search result"
+}

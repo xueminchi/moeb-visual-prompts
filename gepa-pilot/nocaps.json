@@ -1,0 +1,16 @@
+{
+  "repo": "mm-eval/NoCaps",
+  "revision": "90a15f935505429318e46a172deb514b45c0cee9",
+  "files": {
+    "data/validation-00000-of-00002.parquet": {
+      "sha256": "9617de17aa4d632cd371da7792ab51db5380203e335f9d67bcb103586d56e3a9",
+      "size": 429796980,
+      "pointerSize": 134
+    },
+    "data/validation-00001-of-00002.parquet": {
+      "sha256": "6f2a32aff7c9cc6b8a53c0197a9cddacaa290fdff9eef7c333b99507008402fa",
+      "size": 421258107,
+      "pointerSize": 134
+    }
+  }
+}

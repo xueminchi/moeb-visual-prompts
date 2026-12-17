@@ -1,0 +1,20 @@
+{
+  "exclusions": {
+    "image": 4
+  },
+  "source": "90a15f935505429318e46a172deb514b45c0cee9",
+  "groups": {
+    "train": "1889395bae340c58ea01459dfed3d8e77f8f6d8e4daa73b99d0abfe6dd8589ab",
+    "dev": "9f7c8c652dd868a76c77a28e416671cd497734210b382a0482f03337c93e28f7",
+    "held": "4453e4fab9f3de143fa9a2fb5683648f675eabd9668b721f49fa074fd111fb8c"
+  },
+  "old_images": 8247,
+  "old_captions": 34572,
+  "prior": {
+    "train": "1889395bae340c58ea01459dfed3d8e77f8f6d8e4daa73b99d0abfe6dd8589ab",
+    "dev": "9f7c8c652dd868a76c77a28e416671cd497734210b382a0482f03337c93e28f7",
+    "held": "edf0bde35c6e8bfee6bbdc61137ffb3d5a4adde7f2039c9633fb0cffd4931c26"
+  },
+  "overlap_images": 0,
+  "overlap_captions": 0
+}

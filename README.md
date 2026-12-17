@@ -4,6 +4,8 @@ Reproduction kit for the image and video experiments in [MTEB #5363](https://git
 
 [中文快速开始](docs/quickstart-zh.md) · [Experimental protocol](config/study.json) · [Prompts](config/prompts.yaml) · [Tested scope](docs/verification.md)
 
+**[GEPA follow-up on NoCaps](gepa-pilot)** · Both prompt length limits and both seeds led back to EmbeddingGemma 2’s default, `search result`. The [candidate pools](gepa-pilot/selection.csv) and [held-out comparisons](gepa-pilot/held.csv) are separate from the six tasks above.
+
 ## Reproduce the discussion table on CPU
 
 On macOS or Linux with Python 3.12, run **`sh reproduce.sh`** from the repository root. It creates a local environment, installs the pinned analysis stack on first use and writes the verified tables and figures to `runs/replay/`. Subsequent runs with unchanged requirements work offline.
@@ -16,9 +18,10 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m moeb replay
 python -m moeb figures runs/replay
+python -m moeb.prompt_search replay
 ```
 
-Replay verifies hashes, recomputes the estimates and 10,000-draw paired bootstrap intervals from derived observations, then checks **834 rows across 12 CSVs**. A mismatch raises an error. Expected final line is `Matched 834 rows at absolute tolerance 1e-07`. The next command redraws three figures in PNG and PDF. To check file integrity alone, run `python -m moeb verify`.
+Replay verifies hashes, recomputes the estimates and 10,000-draw paired bootstrap intervals from derived observations, then checks **834 rows across 12 CSVs**. A mismatch raises an error. Expected final line is `Matched 834 rows at absolute tolerance 1e-07`. The next command redraws three figures in PNG and PDF. The last command verifies 72 candidate rows and 17 held-out rows for the two NoCaps rounds in `runs/replay/gepa/`. To check file integrity alone, run `python -m moeb verify`.
 
 ### MS COCO · 24,809 queries
 
@@ -73,6 +76,7 @@ Run the same matrix command to resume. It checks completed cells before skipping
 
 | Path | Contents |
 |---|---|
+| [gepa-pilot](gepa-pilot) | Two NoCaps prompt searches, frozen results and [code](moeb/prompt_search). |
 | [evidence](evidence) | Shuffled numerical observations for CPU replay. No captions, raw rankings, embeddings or media. |
 | [reference](reference) | Frozen tables used for comparison. [Aligned long table](reference/aligned.csv) with one row per model, task and condition. |
 | [config](config) | File digests, model and dataset snapshots, exact prompt strings and partition counts. |

@@ -1,0 +1,207 @@
+{
+  "pool": [
+    "search result",
+    "Find the source image for this caption.",
+    "retrieve the original photograph matching this detailed caption.",
+    "Find the original scene in this image matching the caption.",
+    "Find the scene matching this description.",
+    "Retrieve the source image of the photograph matching the caption.",
+    "Locate the exact photograph containing all visual details described in the caption.",
+    "find the source photograph whose visual scene best matches this caption.",
+    "retrieve the original scene depicted in this caption.",
+    "retrieve the specific image that contains these exact visual details.",
+    "retrieve the source image whose scene best matches the caption.",
+    "Locate the source image containing the scene described in this noisy caption."
+  ],
+  "mutations": [
+    {
+      "parent": "search result",
+      "child": "Find the source image for this caption.",
+      "attempts": 1,
+      "mean_score": 0.8677,
+      "misses": 1
+    },
+    {
+      "parent": "search result",
+      "child": "retrieve the original photograph matching this detailed caption.",
+      "attempts": 1,
+      "mean_score": 0.8378,
+      "misses": 1
+    },
+    {
+      "parent": "search result",
+      "child": "Find the original scene in this image matching the caption.",
+      "attempts": 1,
+      "mean_score": 0.9578,
+      "misses": 0
+    },
+    {
+      "parent": "retrieve the original photograph matching this detailed caption.",
+      "child": "Find the scene matching this description.",
+      "attempts": 1,
+      "mean_score": 0.9539,
+      "misses": 0
+    },
+    {
+      "parent": "search result",
+      "child": "Retrieve the source image of the photograph matching the caption.",
+      "attempts": 1,
+      "mean_score": 0.9007,
+      "misses": 0
+    },
+    {
+      "parent": "retrieve the original photograph matching this detailed caption.",
+      "child": "Locate the exact photograph containing all visual details described in the caption.",
+      "attempts": 1,
+      "mean_score": 0.9204,
+      "misses": 0
+    },
+    {
+      "parent": "retrieve the original photograph matching this detailed caption.",
+      "child": "find the source photograph whose visual scene best matches this caption.",
+      "attempts": 1,
+      "mean_score": 0.9007,
+      "misses": 0
+    },
+    {
+      "parent": "retrieve the original photograph matching this detailed caption.",
+      "child": "retrieve the original scene depicted in this caption.",
+      "attempts": 1,
+      "mean_score": 0.8955,
+      "misses": 1
+    },
+    {
+      "parent": "retrieve the original photograph matching this detailed caption.",
+      "child": "retrieve the specific image that contains these exact visual details.",
+      "attempts": 1,
+      "mean_score": 0.9025,
+      "misses": 0
+    },
+    {
+      "parent": "retrieve the original photograph matching this detailed caption.",
+      "child": "retrieve the source image whose scene best matches the caption.",
+      "attempts": 1,
+      "mean_score": 0.8766,
+      "misses": 1
+    },
+    {
+      "parent": "search result",
+      "child": "Locate the source image containing the scene described in this noisy caption.",
+      "attempts": 1,
+      "mean_score": 0.8994,
+      "misses": 1
+    }
+  ],
+  "accepted": [
+    {
+      "instruction": "search result"
+    },
+    {
+      "instruction": "retrieve the original photograph matching this detailed caption."
+    },
+    {
+      "instruction": "retrieve the specific image that contains these exact visual details."
+    },
+    {
+      "instruction": "retrieve the source image whose scene best matches the caption."
+    }
+  ],
+  "inner_scores": [
+    0.8942999025993517,
+    0.8853675022341767,
+    0.8892633591734839,
+    0.8937548246504894
+  ],
+  "parents": [
+    [
+      null
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "raw": "search result",
+  "metric_calls": 1728,
+  "generator_tokens": [
+    [
+      572,
+      47
+    ],
+    [
+      570,
+      37
+    ],
+    [
+      579,
+      44
+    ],
+    [
+      611,
+      33
+    ],
+    [
+      592,
+      48
+    ],
+    [
+      625,
+      46
+    ],
+    [
+      633,
+      51
+    ],
+    [
+      660,
+      54
+    ],
+    [
+      660,
+      38
+    ],
+    [
+      669,
+      46
+    ],
+    [
+      675,
+      64
+    ]
+  ],
+  "seed": 15363,
+  "train_means": {
+    "search result": 0.9024966958200431,
+    "Find the source image for this caption.": 0.8972340917564993,
+    "retrieve the original photograph matching this detailed caption.": 0.8950198706725052,
+    "Find the original scene in this image matching the caption.": 0.892658034322372,
+    "Find the scene matching this description.": 0.8795838128223527,
+    "Retrieve the source image of the photograph matching the caption.": 0.8962619424373106,
+    "Locate the exact photograph containing all visual details described in the caption.": 0.8930498182693328,
+    "find the source photograph whose visual scene best matches this caption.": 0.8887675468105558,
+    "retrieve the original scene depicted in this caption.": 0.8896679071589343,
+    "retrieve the specific image that contains these exact visual details.": 0.8920979494543184,
+    "retrieve the source image whose scene best matches the caption.": 0.8936478150602343,
+    "Locate the source image containing the scene described in this noisy caption.": 0.8841985151086855
+  },
+  "dev_means": {
+    "search result": 0.9056411777438778,
+    "Find the source image for this caption.": 0.8963914948498045,
+    "retrieve the original photograph matching this detailed caption.": 0.8994148087457525,
+    "Find the original scene in this image matching the caption.": 0.8907769238824238,
+    "Find the scene matching this description.": 0.8837503981683184,
+    "Retrieve the source image of the photograph matching the caption.": 0.8979247459304918,
+    "Locate the exact photograph containing all visual details described in the caption.": 0.8971081209617344,
+    "find the source photograph whose visual scene best matches this caption.": 0.8875530431293661,
+    "retrieve the original scene depicted in this caption.": 0.8926950804243539,
+    "retrieve the specific image that contains these exact visual details.": 0.8962055026484688,
+    "retrieve the source image whose scene best matches the caption.": 0.8943695210409679,
+    "Locate the source image containing the scene described in this noisy caption.": 0.8870895406452124
+  },
+  "chosen": "search result"
+}

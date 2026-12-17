@@ -24,3 +24,9 @@ Verified on existing Linux CUDA environments with the original pinned assets. Ea
 The Flickr30k full run reproduced CLIP mean nDCG@10 of 0.73679528 and the literal-prefix result of 0.71047086. All emitted per-query numerical fields matched the original audit after applying its row permutation. The download path was also tested separately from an empty asset directory on Flickr30k.
 
 The pilot gallery contains only selected targets. Its scores are unsuitable for comparison to a full result. The complete 27-cell GPU matrix was originally run in four rounds. The packaging check reran the eight entries above. The GPU tests reused the installed environment and cached assets. A clean installation of the Linux environment and fresh downloads of every model were not repeated. Use the pinned requirements, platform-appropriate video libraries and the pilot command to check a new machine.
+
+## NoCaps follow-up
+
+The [GEPA replay](../gepa-pilot) checks both frozen selections and rebuilds the held-out scores, Top-10 set change rates and 10,000-draw paired intervals. It reads the stored search and dev means. The two CSVs have 72 candidate rows and 17 held-out rows including repeated selections. On the original data, the portable loader recovered all four group hashes from the pinned parquet files and the published indices.
+
+With `gepa==0.1.4` installed alongside the test dependencies, two additional CPU tests use the real optimizer with synthetic scores and scripted proposals. The original experiments used GPU workers. We tested the portable single-GPU driver with these substitutes and verified its asset loader separately. A fresh end-to-end GPU search with this driver remains untested.

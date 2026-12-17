@@ -1,0 +1,73 @@
+round,pool,position,prompt,words,search_ndcg10,dev_ndcg10,dev_delta_default,dev_winner,best_nondefault,gepa_internal_winner
+pilot,fixed,0,search result,2,0.902496696,0.905641178,0.000000000,1,0,
+pilot,fixed,1,image search,2,0.903499959,0.902825911,-0.002815267,0,0,
+pilot,fixed,2,image retrieval,2,0.903954898,0.903674344,-0.001966834,0,1,
+pilot,fixed,3,photo search,2,0.901923152,0.902724907,-0.002916271,0,0,
+pilot,fixed,4,visual search,2,0.897100803,0.897045753,-0.008595425,0,0,
+pilot,fixed,5,image matching,2,0.888925858,0.891794688,-0.013846489,0,0,
+pilot,fixed,6,caption matching,2,0.891704221,0.896761637,-0.008879540,0,0,
+pilot,fixed,7,photograph retrieval,2,0.894942861,0.899079958,-0.006561219,0,0,
+pilot,fixed,8,matching image,2,0.879817838,0.884905557,-0.020735621,0,0,
+pilot,fixed,9,Find an image that matches the given caption.,8,0.901056842,0.901448539,-0.004192639,0,0,
+pilot,fixed,10,Retrieve the picture described by this text.,7,0.891924377,0.893682229,-0.011958948,0,0,
+pilot,fixed,11,Which photo matches this description?,5,0.885780185,0.889048578,-0.016592600,0,0,
+pilot,gepa5363,0,search result,2,0.902496696,0.905641178,0.000000000,1,0,1
+pilot,gepa5363,1,Find the exact source image matching this caption.,8,0.900298939,0.900886140,-0.004755038,0,1,0
+pilot,gepa5363,2,Find the source image that corresponds to this caption.,9,0.897164362,0.898552944,-0.007088234,0,0,0
+pilot,gepa5363,3,Retrieve the exact source image for this caption from the provided results.,12,0.897061191,0.900064142,-0.005577035,0,0,0
+pilot,gepa5363,4,Select the best matching source image from the top ten results.,11,0.872390713,0.868398564,-0.037242614,0,0,0
+pilot,gepa5363,5,Find the exact source image that is the best match.,10,0.883331375,0.882692291,-0.022948887,0,0,0
+pilot,gepa5363,6,Match the source image to this caption by its visual content.,11,0.894309195,0.894919760,-0.010721418,0,0,0
+pilot,gepa5363,7,Retrieve the source image for this caption using the task label.,11,0.895113668,0.896856613,-0.008784565,0,0,0
+pilot,gepa5363,8,Select the best source image for this caption from the top ten.,12,0.888689580,0.889536039,-0.016105138,0,0,0
+pilot,gepa5363,9,Match the source image by its visual content.,8,0.884888125,0.883619044,-0.022022134,0,0,0
+pilot,gepa5363,10,Locate the precise source image matching this caption exactly.,9,0.900178066,0.898402055,-0.007239123,0,0,0
+pilot,gepa5363,11,Find the clearest source image for this visual description.,9,0.892761305,0.892400518,-0.013240660,0,0,0
+pilot,gepa15363,0,search result,2,0.902496696,0.905641178,0.000000000,1,0,1
+pilot,gepa15363,1,Find the source image for this caption.,7,0.897234092,0.896391495,-0.009249683,0,0,0
+pilot,gepa15363,2,retrieve the original photograph matching this detailed caption.,8,0.895019871,0.899414809,-0.006226369,0,1,0
+pilot,gepa15363,3,Find the original scene in this image matching the caption.,10,0.892658034,0.890776924,-0.014864254,0,0,0
+pilot,gepa15363,4,Find the scene matching this description.,6,0.879583813,0.883750398,-0.021890780,0,0,0
+pilot,gepa15363,5,Retrieve the source image of the photograph matching the caption.,10,0.896261942,0.897924746,-0.007716432,0,0,0
+pilot,gepa15363,6,Locate the exact photograph containing all visual details described in the caption.,12,0.893049818,0.897108121,-0.008533057,0,0,0
+pilot,gepa15363,7,find the source photograph whose visual scene best matches this caption.,11,0.888767547,0.887553043,-0.018088135,0,0,0
+pilot,gepa15363,8,retrieve the original scene depicted in this caption.,8,0.889667907,0.892695080,-0.012946097,0,0,0
+pilot,gepa15363,9,retrieve the specific image that contains these exact visual details.,10,0.892097949,0.896205503,-0.009435675,0,0,0
+pilot,gepa15363,10,retrieve the source image whose scene best matches the caption.,10,0.893647815,0.894369521,-0.011271657,0,0,0
+pilot,gepa15363,11,Locate the source image containing the scene described in this noisy caption.,12,0.884198515,0.887089541,-0.018551637,0,0,0
+short,fixed,0,search result,2,0.902496696,0.905641178,0.000000000,1,0,
+short,fixed,1,image search,2,0.903499959,0.902825911,-0.002815267,0,0,
+short,fixed,2,image retrieval,2,0.903954898,0.903674344,-0.001966834,0,1,
+short,fixed,3,photo search,2,0.901923152,0.902724907,-0.002916271,0,0,
+short,fixed,4,visual search,2,0.897100803,0.897045753,-0.008595425,0,0,
+short,fixed,5,image matching,2,0.888925858,0.891794688,-0.013846489,0,0,
+short,fixed,6,caption matching,2,0.891704221,0.896761637,-0.008879540,0,0,
+short,fixed,7,photograph retrieval,2,0.894942861,0.899079958,-0.006561219,0,0,
+short,fixed,8,matching image,2,0.879817838,0.884905557,-0.020735621,0,0,
+short,fixed,9,retrieval,1,0.894699902,0.898617039,-0.007024139,0,0,
+short,fixed,10,image,1,0.898507157,0.900718206,-0.004922972,0,0,
+short,fixed,11,image search result,3,0.901937580,0.902653054,-0.002988123,0,0,
+short,gepa5363,0,search result,2,0.902496696,0.905641178,0.000000000,1,0,1
+short,gepa5363,1,source image,2,0.890540668,0.891687261,-0.013953917,0,1,0
+short,gepa5363,2,find matching image,3,0.877358729,0.877849410,-0.027791768,0,0,0
+short,gepa5363,3,gold image,2,0.882642758,0.889558867,-0.016082311,0,0,0
+short,gepa5363,4,nearest gold image,3,0.883796160,0.888987009,-0.016654168,0,0,0
+short,gepa5363,5,closest gold,2,0.879366235,0.877450857,-0.028190321,0,0,0
+short,gepa5363,6,source match,2,0.886100421,0.889788482,-0.015852696,0,0,0
+short,gepa5363,7,source similarity,2,0.881283181,0.885722641,-0.019918537,0,0,0
+short,gepa5363,8,exact visual match,3,0.879528430,0.882559340,-0.023081837,0,0,0
+short,gepa5363,9,temporal source,2,0.874155571,0.879775975,-0.025865203,0,0,0
+short,gepa5363,10,visual query match,3,0.887036947,0.889099564,-0.016541614,0,0,0
+short,gepa5363,11,closest visual,2,0.879397194,0.882817278,-0.022823900,0,0,0
+short,gepa15363,0,search result,2,0.902496696,0.905641178,0.000000000,1,0,1
+short,gepa15363,1,hard negative,2,0.863751091,0.858081281,-0.047559897,0,0,0
+short,gepa15363,2,task match,2,0.876278997,0.881481060,-0.024160118,0,0,0
+short,gepa15363,3,visual detail,2,0.887690098,0.891972357,-0.013668821,0,0,0
+short,gepa15363,4,search fine details,3,0.901951299,0.898723859,-0.006917319,0,0,0
+short,gepa15363,5,match gold image,3,0.880643524,0.882875318,-0.022765860,0,0,0
+short,gepa15363,6,margin boost,2,0.870957226,0.871661066,-0.033980112,0,0,0
+short,gepa15363,7,search material,2,0.906129137,0.900716941,-0.004924237,0,1,0
+short,gepa15363,8,visual focus,2,0.891954439,0.891236587,-0.014404591,0,0,0
+short,gepa15363,9,visual similarity,2,0.879169106,0.885839232,-0.019801946,0,0,0
+short,gepa15363,10,rank gold first,3,0.868068746,0.864378503,-0.041262675,0,0,0
+short,gepa15363,11,caption match,2,0.894998868,0.895575033,-0.010066145,0,0,0

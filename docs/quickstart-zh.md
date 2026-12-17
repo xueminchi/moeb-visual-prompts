@@ -2,6 +2,10 @@
 
 [研究问题与英文入口](../README.md) · [实验细节](methods.md) · [验证范围](verification.md)
 
+## 两轮 GEPA 搜索
+
+[NoCaps 实验](../gepa-pilot/README.md)单独检验 GEPA 能否改进 EmbeddingGemma 2 的默认指令。两轮分别允许 1–12 个词和 1–3 个词。两个随机种子和手工候选池在两轮中都选回了 `search result`。两轮的留出图片不同，分数只在各轮内比较。查看[全部候选](../gepa-pilot/selection.csv)和[留出结果](../gepa-pilot/held.csv)。
+
 ## 先复核已分享的结果
 
 在仓库根目录执行 **`sh reproduce.sh`**。需要 Python 3.12，首次运行会在仓库内创建专用环境并安装依赖。后续复核无需网络或 GPU，输出位于 `runs/replay/`。
@@ -14,9 +18,10 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m moeb replay
 python -m moeb figures runs/replay
+python -m moeb.prompt_search replay
 ```
 
-第一条实验命令读取打乱顺序后的逐查询统计量，按目标聚类进行 10,000 次配对重采样，重建 12 张表并与参考值核对。第二条生成三张 PNG 和三份 PDF。结果写入 `runs/replay/`。只需快速检查文件时，用 `python -m moeb verify`。
+第一条实验命令读取打乱顺序后的逐查询统计量，按目标聚类进行 10,000 次配对重采样，重建 12 张表并与参考值核对。第二条生成三张 PNG 和三份 PDF。最后一条单独核对两轮 GEPA 的选词记录、逐图得分和配对区间，输出 72 行候选记录和 17 行留出结果。结果写入 `runs/replay/`。只需快速检查文件时，用 `python -m moeb verify`。
 
 | 想确认的问题 | 看哪一列 |
 |---|---|

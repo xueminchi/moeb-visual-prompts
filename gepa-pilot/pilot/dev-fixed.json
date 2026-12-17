@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "search result": 0.9056411777438778,
+    "image search": 0.9028259112427361,
+    "image retrieval": 0.9036743438262549,
+    "photo search": 0.9027249069454462,
+    "visual search": 0.8970457527133148,
+    "image matching": 0.8917946883594543,
+    "caption matching": 0.8967616373819023,
+    "photograph retrieval": 0.8990799584799042,
+    "matching image": 0.8849055566128008,
+    "Find an image that matches the given caption.": 0.9014485389300747,
+    "Retrieve the picture described by this text.": 0.8936822293995174,
+    "Which photo matches this description?": 0.8890485779193001
+  },
+  "winner": "search result"
+}

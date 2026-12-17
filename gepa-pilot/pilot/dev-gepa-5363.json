@@ -1,0 +1,226 @@
+{
+  "pool": [
+    "search result",
+    "Find the exact source image matching this caption.",
+    "Find the source image that corresponds to this caption.",
+    "Retrieve the exact source image for this caption from the provided results.",
+    "Select the best matching source image from the top ten results.",
+    "Find the exact source image that is the best match.",
+    "Match the source image to this caption by its visual content.",
+    "Retrieve the source image for this caption using the task label.",
+    "Select the best source image for this caption from the top ten.",
+    "Match the source image by its visual content.",
+    "Locate the precise source image matching this caption exactly.",
+    "Find the clearest source image for this visual description."
+  ],
+  "mutations": [
+    {
+      "parent": "search result",
+      "child": "Find the exact source image matching this caption.",
+      "attempts": 1,
+      "mean_score": 0.9591,
+      "misses": 0
+    },
+    {
+      "parent": "search result",
+      "child": "Find the source image that corresponds to this caption.",
+      "attempts": 1,
+      "mean_score": 0.837,
+      "misses": 1
+    },
+    {
+      "parent": "search result",
+      "child": "Retrieve the exact source image for this caption from the provided results.",
+      "attempts": 1,
+      "mean_score": 0.9035,
+      "misses": 1
+    },
+    {
+      "parent": "search result",
+      "child": "Select the best matching source image from the top ten results.",
+      "attempts": 1,
+      "mean_score": 0.9238,
+      "misses": 0
+    },
+    {
+      "parent": "search result",
+      "child": "Find the exact source image that is the best match.",
+      "attempts": 2,
+      "mean_score": 0.9591,
+      "misses": 0
+    },
+    {
+      "parent": "Retrieve the exact source image for this caption from the provided results.",
+      "child": "Match the source image to this caption by its visual content.",
+      "attempts": 2,
+      "mean_score": 0.8834,
+      "misses": 1
+    },
+    {
+      "parent": "Retrieve the exact source image for this caption from the provided results.",
+      "child": "Retrieve the source image for this caption using the task label.",
+      "attempts": 1,
+      "mean_score": 0.8407,
+      "misses": 1
+    },
+    {
+      "parent": "Retrieve the source image for this caption using the task label.",
+      "child": "Select the best source image for this caption from the top ten.",
+      "attempts": 1,
+      "mean_score": 0.9578,
+      "misses": 0
+    },
+    {
+      "parent": "Retrieve the source image for this caption using the task label.",
+      "child": "Match the source image by its visual content.",
+      "attempts": 2,
+      "mean_score": 0.8244,
+      "misses": 1
+    },
+    {
+      "parent": "search result",
+      "child": "Locate the precise source image matching this caption exactly.",
+      "attempts": 1,
+      "mean_score": 0.926,
+      "misses": 1
+    },
+    {
+      "parent": "Select the best source image for this caption from the top ten.",
+      "child": "Find the clearest source image for this visual description.",
+      "attempts": 1,
+      "mean_score": 0.9306,
+      "misses": 0
+    }
+  ],
+  "accepted": [
+    {
+      "instruction": "search result"
+    },
+    {
+      "instruction": "Retrieve the exact source image for this caption from the provided results."
+    },
+    {
+      "instruction": "Match the source image to this caption by its visual content."
+    },
+    {
+      "instruction": "Retrieve the source image for this caption using the task label."
+    },
+    {
+      "instruction": "Select the best source image for this caption from the top ten."
+    }
+  ],
+  "inner_scores": [
+    0.9088955045955712,
+    0.8989273183697073,
+    0.8977381619706187,
+    0.8943104948677716,
+    0.8952740328370392
+  ],
+  "parents": [
+    [
+      null
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      3
+    ]
+  ],
+  "raw": "search result",
+  "metric_calls": 1984,
+  "generator_tokens": [
+    [
+      571,
+      41
+    ],
+    [
+      568,
+      62
+    ],
+    [
+      581,
+      43
+    ],
+    [
+      589,
+      47
+    ],
+    [
+      605,
+      42
+    ],
+    [
+      632,
+      47
+    ],
+    [
+      647,
+      47
+    ],
+    [
+      674,
+      85
+    ],
+    [
+      651,
+      44
+    ],
+    [
+      662,
+      49
+    ],
+    [
+      670,
+      43
+    ],
+    [
+      697,
+      48
+    ],
+    [
+      669,
+      45
+    ],
+    [
+      705,
+      38
+    ]
+  ],
+  "seed": 5363,
+  "train_means": {
+    "search result": 0.9024966958200431,
+    "Find the exact source image matching this caption.": 0.9002989390828695,
+    "Find the source image that corresponds to this caption.": 0.8971643616818952,
+    "Retrieve the exact source image for this caption from the provided results.": 0.8970611910600867,
+    "Select the best matching source image from the top ten results.": 0.8723907131942337,
+    "Find the exact source image that is the best match.": 0.8833313752698844,
+    "Match the source image to this caption by its visual content.": 0.894309194521366,
+    "Retrieve the source image for this caption using the task label.": 0.8951136678061686,
+    "Select the best source image for this caption from the top ten.": 0.8886895804453057,
+    "Match the source image by its visual content.": 0.8848881245042499,
+    "Locate the precise source image matching this caption exactly.": 0.9001780660632597,
+    "Find the clearest source image for this visual description.": 0.892761305483199
+  },
+  "dev_means": {
+    "search result": 0.9056411777438778,
+    "Find the exact source image matching this caption.": 0.9008861401980441,
+    "Find the source image that corresponds to this caption.": 0.8985529436811097,
+    "Retrieve the exact source image for this caption from the provided results.": 0.9000641423647799,
+    "Select the best matching source image from the top ten results.": 0.8683985635048659,
+    "Find the exact source image that is the best match.": 0.8826922908231675,
+    "Match the source image to this caption by its visual content.": 0.8949197601644138,
+    "Retrieve the source image for this caption using the task label.": 0.8968566130098496,
+    "Select the best source image for this caption from the top ten.": 0.8895360393884424,
+    "Match the source image by its visual content.": 0.8836190441178466,
+    "Locate the precise source image matching this caption exactly.": 0.8984020546087432,
+    "Find the clearest source image for this visual description.": 0.8924005177777631
+  },
+  "chosen": "search result"
+}

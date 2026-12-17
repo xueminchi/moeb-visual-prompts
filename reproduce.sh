@@ -15,4 +15,5 @@ if ! cmp -s requirements.txt "$venv/replay-requirements.txt"; then
 fi
 "$py" -m moeb replay
 "$py" -m moeb figures runs/replay
+"$py" -m moeb.prompt_search replay
 printf '%s\n' 'Verified tables and figures are in runs/replay/'

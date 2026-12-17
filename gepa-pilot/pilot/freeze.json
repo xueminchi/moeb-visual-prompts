@@ -1,0 +1,20 @@
+{
+  "arms": {
+    "default": "search result",
+    "simple": "search result",
+    "gepa5363": "search result",
+    "internal5363": "search result",
+    "gepa15363": "search result",
+    "internal15363": "search result",
+    "empty": "",
+    "sentence": "Find an image that matches the given caption."
+  },
+  "inputs": {
+    "train-fixed.json": "fe834757c53bacd2a13d11dd23d74824dd38f6a9262e136d88217e8f373c492b",
+    "dev-fixed.json": "d5d875a9ffb0cd4357a9a06162f74d6e018ae4da614b800cf6b75ff1d8b04238",
+    "dev-gepa-5363.json": "7d5a41c354bd39d296ec4168181300a0917ea93197f3efa5ab80272685c3a27b",
+    "dev-gepa-15363.json": "94b34eefdaac467e6e12d4a6901257e6247070b57a603ddd13d2831aecb873cb"
+  },
+  "split": "1501cb6c8961bf5a668937d7d69914e918b504a4a302310b5433d8d12524617d",
+  "n": 5120
+}

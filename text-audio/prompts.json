@@ -1,0 +1,8 @@
+{
+ "sci": ["SciFact","Given a scientific claim, retrieve documents that support or refute the claim","Given a scientific claim, find documents that support or refute the claim","Find evidence in the literature for or against this scientific claim.","Which papers support or challenge the scientific claim?"],
+ "nf": ["NFCorpus","Given a question, retrieve relevant documents that best answer the question","Given a question, find relevant documents that best answer the question","Find the documents most relevant to answering this question.","Which documents best answer the question?"],
+ "arg": ["ArguAna","Given a claim, find documents that refute the claim","Given a claim, retrieve documents that refute the claim","Find counterarguments to the following claim.","Which documents argue against the claim?"],
+ "au": ["AudioCapsT2ARetrieval","Find the audio clip that matches the given caption.","Retrieve the audio clip that matches the given caption.","Given the caption, find the matching audio clip.","Which audio clip best matches this caption?"],
+ "mac": ["MACST2ARetrieval.v2","Find the audio clip that matches the given caption.","Retrieve the audio clip that matches the given caption.","Given the caption, find the matching audio clip.","Which audio clip best matches this caption?"],
+ "clo": ["ClothoT2ARetrieval.v2","Find the audio clip that matches the given caption.","Retrieve the audio clip that matches the given caption.","Given the caption, find the matching audio clip.","Which audio clip best matches this caption?"]
+}

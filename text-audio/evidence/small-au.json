@@ -1,0 +1,66 @@
+{
+  "model": "jinaai/jina-embeddings-v5-omni-small",
+  "revision": "dfdcc361ec47c69a5afcd81e4bd148abb9d0568e",
+  "task": "AudioCapsT2ARetrieval",
+  "dataset": {
+    "path": "mteb/audiocaps_t2a",
+    "revision": "cb63d82bd4b2868f5e6410bf771d1c91bfc50203"
+  },
+  "n": 4411,
+  "m": 883,
+  "ignore_same_id": false,
+  "n_shared_ids": 0,
+  "labels": {
+    "1": 4411
+  },
+  "duplicate_queries": 210,
+  "gallery_hash": "e111a63ab5dc9ccfd04a2a3d8673873c4810fdbc429fde172940a4bee08e3e0d",
+  "arms": {
+    "D": {
+      "prompt": [
+        "retrieval",
+        "Query: "
+      ],
+      "ndcg": 0.4444918796482984,
+      "hit5": 0.549535252777148,
+      "boundary_ties": 0
+    },
+    "no_prefix": {
+      "prompt": [
+        "retrieval",
+        ""
+      ],
+      "ndcg": 0.4200097126584376,
+      "hit5": 0.5157560643844933,
+      "boundary_ties": 0
+    },
+    "matching": {
+      "prompt": [
+        "text-matching",
+        "Query: "
+      ],
+      "ndcg": 0.393737248680274,
+      "hit5": 0.4758558150079347,
+      "boundary_ties": 0
+    },
+    "both": {
+      "prompt": [
+        "text-matching",
+        ""
+      ],
+      "ndcg": 0.33921800285694337,
+      "hit5": 0.4191793244162321,
+      "boundary_ties": 0
+    }
+  },
+  "versions": {
+    "torch": "2.10.0",
+    "numpy": "2.5.5",
+    "datasets": "4.1.1",
+    "transformers": "5.27.1",
+    "sentence-transformers": "6.3.0",
+    "pytrec-eval-terrier": "0.5.11"
+  },
+  "repeated": "D",
+  "repeat_max_error": 0.0
+}

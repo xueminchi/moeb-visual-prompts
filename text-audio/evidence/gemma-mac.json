@@ -1,0 +1,79 @@
+{
+  "model": "google/embeddinggemma-2",
+  "revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+  "task": "MACST2ARetrieval.v2",
+  "dataset": {
+    "path": "mteb/MACS_t2a",
+    "revision": "8fc9588704d45687b0f36fd5baf772ce03ec93ac"
+  },
+  "n": 384,
+  "m": 393,
+  "ignore_same_id": false,
+  "n_shared_ids": 0,
+  "labels": {
+    "1": 393
+  },
+  "duplicate_queries": 0,
+  "gallery_hash": "117da08e1defbd8ef2e630c2d1d096cb328a059e73f84b93afc958eadb2c301e",
+  "arms": {
+    "D": {
+      "prompt": "search result",
+      "ndcg": 0.04650719165726874,
+      "hit5": 0.0703125,
+      "boundary_ties": 0,
+      "token_digest": "a3315290f277c1ca48a43a3e88997b781606ac02267b97a72b4289cc19607cef"
+    },
+    "P0": {
+      "prompt": "",
+      "ndcg": 0.04387789644830026,
+      "hit5": 0.059895833333333336,
+      "boundary_ties": 0,
+      "token_digest": "f33074d1564fbfe82ae5bfd8310f76ef1daf5b8f06e91ea65446063756f91532"
+    },
+    "P1": {
+      "prompt": "Find the audio clip that matches the given caption.",
+      "ndcg": 0.03533650917384485,
+      "hit5": 0.0390625,
+      "boundary_ties": 0,
+      "token_digest": "513b36f49f4fc4c68b3f8577ce010acb90f90841a6a4e4756509ae35d0f5c04f"
+    },
+    "P2": {
+      "prompt": "Retrieve the audio clip that matches the given caption.",
+      "ndcg": 0.04004366872521576,
+      "hit5": 0.044270833333333336,
+      "boundary_ties": 0,
+      "token_digest": "ed0a9b58bc47544c07a8b5703c2770c40201bde51d381038054fd459cee0eebb"
+    },
+    "P3": {
+      "prompt": "Given the caption, find the matching audio clip.",
+      "ndcg": 0.031831700197384925,
+      "hit5": 0.0390625,
+      "boundary_ties": 0,
+      "token_digest": "b30e217ba04f4e1abf88e76700694e2a582b8084e18aabaed1efa61853405c57"
+    },
+    "P4": {
+      "prompt": "Which audio clip best matches this caption?",
+      "ndcg": 0.04198831751920044,
+      "hit5": 0.044270833333333336,
+      "boundary_ties": 0,
+      "token_digest": "41a5251a6b822c9c62fccaba853d328c918f400fe947d61606c091498380d99b"
+    },
+    "prefix": {
+      "prompt": "",
+      "ndcg": 0.0318026849955423,
+      "hit5": 0.03125,
+      "boundary_ties": 0,
+      "token_digest": "c5ddeb905a0c270ea153b54021c2e6839788c657484d99f4c6bb53e06dfcc06a"
+    }
+  },
+  "versions": {
+    "torch": "2.10.0",
+    "numpy": "2.5.5",
+    "datasets": "4.1.1",
+    "transformers": "5.27.1",
+    "sentence-transformers": "6.3.0",
+    "pytrec-eval-terrier": "0.5.11"
+  },
+  "repeated": "P1",
+  "repeat_max_error": 0.0
+}

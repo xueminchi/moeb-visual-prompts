@@ -1,0 +1,80 @@
+{
+  "model": "google/embeddinggemma-2",
+  "revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+  "task": "NFCorpus",
+  "dataset": {
+    "path": "mteb/nfcorpus",
+    "revision": "ec0fa4fe99da2ff19ca1214b7966684033a58814"
+  },
+  "n": 323,
+  "m": 3633,
+  "ignore_same_id": false,
+  "n_shared_ids": 0,
+  "labels": {
+    "2": 576,
+    "1": 11758
+  },
+  "duplicate_queries": 0,
+  "gallery_hash": "8551c7126f277cad6d1aaa886c14a62d7ecd670d152c452cc60c309d3bf82121",
+  "arms": {
+    "D": {
+      "prompt": "search result",
+      "ndcg": 0.3690355072199761,
+      "hit5": 0.6934984520123839,
+      "boundary_ties": 5,
+      "token_digest": "119c7905361bb59c0c54489ccaa78ca652c5f0303575f7f17ce30306cabe63d8"
+    },
+    "P0": {
+      "prompt": "",
+      "ndcg": 0.359528968156856,
+      "hit5": 0.6749226006191951,
+      "boundary_ties": 1,
+      "token_digest": "9d6ac1242aff12572d8ef962ec5bc114e1b4e55745458aa94b6238a076009b7b"
+    },
+    "P1": {
+      "prompt": "Given a question, retrieve relevant documents that best answer the question",
+      "ndcg": 0.35020756349553006,
+      "hit5": 0.6749226006191951,
+      "boundary_ties": 1,
+      "token_digest": "993f6cdc2f848ef51b83709216699677547dab67844306cc5a178d786f5aa96a"
+    },
+    "P2": {
+      "prompt": "Given a question, find relevant documents that best answer the question",
+      "ndcg": 0.3419457313661291,
+      "hit5": 0.6687306501547987,
+      "boundary_ties": 4,
+      "token_digest": "8aee74178af4a3cc7866f4f8d7ab26cc313cbc8d6f3b44abf9690ce3acc15a8e"
+    },
+    "P3": {
+      "prompt": "Find the documents most relevant to answering this question.",
+      "ndcg": 0.3348858570815738,
+      "hit5": 0.6780185758513931,
+      "boundary_ties": 2,
+      "token_digest": "a5a5e7ba0382667d20cea1cba6585bdbed36837d5fb942a5885d83ab494251ff"
+    },
+    "P4": {
+      "prompt": "Which documents best answer the question?",
+      "ndcg": 0.3308407673742045,
+      "hit5": 0.6594427244582043,
+      "boundary_ties": 4,
+      "token_digest": "7c05485bfc4dcd25e0b2e61a3055360fa3ecc072ec6b6fb8f83db5e861c6af34"
+    },
+    "prefix": {
+      "prompt": "",
+      "ndcg": 0.3285124492159137,
+      "hit5": 0.653250773993808,
+      "boundary_ties": 3,
+      "token_digest": "07e6636c1eb08fa43cafe96fe221b03c1bf35538ceb08718bd416160a239c746"
+    }
+  },
+  "versions": {
+    "torch": "2.10.0",
+    "numpy": "2.5.5",
+    "datasets": "4.1.1",
+    "transformers": "5.27.1",
+    "sentence-transformers": "6.3.0",
+    "pytrec-eval-terrier": "0.5.11"
+  },
+  "repeated": "P1",
+  "repeat_max_error": 0.0
+}

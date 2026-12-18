@@ -1,4 +1,10 @@
-# Do task instructions improve visual retrieval?
+# Do task instructions improve retrieval?
+
+**[Text and audio extension · 12 tasks](text-audio)** · We added three text and three audio galleries to the six visual tasks. Across 46,621 text queries, EmbeddingGemma 2’s MTEB default had the highest mean nDCG@10 on every task among the tested prompts. On Clotho v2, replacing *Find* with *Retrieve* changed the top-ten set for 77.2% of queries while the mean moved by just +0.0004.
+
+[Four-page analysis](text-audio/paper/analysis.pdf) · [Figures and LaTeX](text-audio/paper) · [Task scores](text-audio/results/main.csv) · [Reproduce all 12 tasks on CPU](text-audio#reproduce-the-paper-from-observations)
+
+## Original image and video experiments
 
 Reproduction kit for the image and video experiments in [MTEB #5363](https://github.com/embeddings-benchmark/mteb/issues/5363). This is a contributor's study, independent of the official benchmark release. Six English retrieval tasks cover **34,572 queries**. The [methods](docs/methods.md) describe the four rounds, including the extra Qwen and matched-prefix experiments.
 
@@ -76,6 +82,7 @@ Run the same matrix command to resume. It checks completed cells before skipping
 
 | Path | Contents |
 |---|---|
+| [text-audio](text-audio) | Twelve-task comparison, text and audio inference code, per-query measurements, figures and manuscript sources. |
 | [gepa-pilot](gepa-pilot) | Two NoCaps prompt searches, frozen results and [code](moeb/prompt_search). |
 | [evidence](evidence) | Shuffled numerical observations for CPU replay. No captions, raw rankings, embeddings or media. |
 | [reference](reference) | Frozen tables used for comparison. [Aligned long table](reference/aligned.csv) with one row per model, task and condition. |

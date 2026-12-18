@@ -1,0 +1,67 @@
+{
+  "model": "jinaai/jina-embeddings-v5-omni-small",
+  "revision": "dfdcc361ec47c69a5afcd81e4bd148abb9d0568e",
+  "task": "NFCorpus",
+  "dataset": {
+    "path": "mteb/nfcorpus",
+    "revision": "ec0fa4fe99da2ff19ca1214b7966684033a58814"
+  },
+  "n": 323,
+  "m": 3633,
+  "ignore_same_id": false,
+  "n_shared_ids": 0,
+  "labels": {
+    "2": 576,
+    "1": 11758
+  },
+  "duplicate_queries": 0,
+  "gallery_hash": "64d27429c2eab0c9cf90b796cfed3e163343388c5ec1a7ff264c79dccbbbaf93",
+  "arms": {
+    "D": {
+      "prompt": [
+        "retrieval",
+        "Query: "
+      ],
+      "ndcg": 0.3973558006057615,
+      "hit5": 0.7275541795665634,
+      "boundary_ties": 0
+    },
+    "no_prefix": {
+      "prompt": [
+        "retrieval",
+        ""
+      ],
+      "ndcg": 0.3473667865605689,
+      "hit5": 0.6563467492260062,
+      "boundary_ties": 1
+    },
+    "matching": {
+      "prompt": [
+        "text-matching",
+        "Query: "
+      ],
+      "ndcg": 0.39442923745253905,
+      "hit5": 0.7058823529411765,
+      "boundary_ties": 1
+    },
+    "both": {
+      "prompt": [
+        "text-matching",
+        ""
+      ],
+      "ndcg": 0.32460912687702626,
+      "hit5": 0.6346749226006192,
+      "boundary_ties": 0
+    }
+  },
+  "versions": {
+    "torch": "2.10.0",
+    "numpy": "2.5.5",
+    "datasets": "4.1.1",
+    "transformers": "5.27.1",
+    "sentence-transformers": "6.3.0",
+    "pytrec-eval-terrier": "0.5.11"
+  },
+  "repeated": "D",
+  "repeat_max_error": 0.0
+}

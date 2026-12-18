@@ -1,0 +1,79 @@
+{
+  "model": "google/embeddinggemma-2",
+  "revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+  "task": "SciFact",
+  "dataset": {
+    "path": "mteb/scifact",
+    "revision": "d56462d0e63a25450459c4f213e49ffdb866f7f9"
+  },
+  "n": 300,
+  "m": 5183,
+  "ignore_same_id": false,
+  "n_shared_ids": 0,
+  "labels": {
+    "1": 339
+  },
+  "duplicate_queries": 0,
+  "gallery_hash": "471dd6e2ee23dd879337c4a3177120d7987e8ec1f4ce3af131771317fe155cad",
+  "arms": {
+    "D": {
+      "prompt": "fact checking",
+      "ndcg": 0.8512667190790227,
+      "hit5": 0.8933333333333333,
+      "boundary_ties": 0,
+      "token_digest": "6db73e9cd6a1ec7f02fd612509b43166e98ddecc6b961f9c8c90e597b5f1bde1"
+    },
+    "P0": {
+      "prompt": "",
+      "ndcg": 0.844063065260784,
+      "hit5": 0.8766666666666667,
+      "boundary_ties": 0,
+      "token_digest": "a8997f5cad0d0845113f89db3f60efe4fb2beba1c9c6ec4fec61404d6fd5017b"
+    },
+    "P1": {
+      "prompt": "Given a scientific claim, retrieve documents that support or refute the claim",
+      "ndcg": 0.8499939676633157,
+      "hit5": 0.8833333333333333,
+      "boundary_ties": 0,
+      "token_digest": "46dcd6cb126589a9d2974cbc907ac9d5dcfda1bb090d4215040cd8c5f12dfcd8"
+    },
+    "P2": {
+      "prompt": "Given a scientific claim, find documents that support or refute the claim",
+      "ndcg": 0.8347036154792769,
+      "hit5": 0.88,
+      "boundary_ties": 0,
+      "token_digest": "7b1df218cdd6ab8596e9e45154241d8683c16b966e09780ed54b713b53a49979"
+    },
+    "P3": {
+      "prompt": "Find evidence in the literature for or against this scientific claim.",
+      "ndcg": 0.8365352084306411,
+      "hit5": 0.89,
+      "boundary_ties": 0,
+      "token_digest": "f6afa1d510d4ea5ecfc39f963b6755a51f09f4eeaeb0682111d5f999895ef752"
+    },
+    "P4": {
+      "prompt": "Which papers support or challenge the scientific claim?",
+      "ndcg": 0.8229915754170859,
+      "hit5": 0.8733333333333333,
+      "boundary_ties": 0,
+      "token_digest": "e122e2bc78a87d32a1a8b34e93a2b347458a724019ba617e94d04f4ebe4d76f9"
+    },
+    "prefix": {
+      "prompt": "",
+      "ndcg": 0.8325369249048835,
+      "hit5": 0.8833333333333333,
+      "boundary_ties": 0,
+      "token_digest": "988acffc66ec9cae6a1be6f8b47c24d30e2dced571758583a55f9cacde273661"
+    }
+  },
+  "versions": {
+    "torch": "2.10.0",
+    "numpy": "2.5.5",
+    "datasets": "4.1.1",
+    "transformers": "5.27.1",
+    "sentence-transformers": "6.3.0",
+    "pytrec-eval-terrier": "0.5.11"
+  },
+  "repeated": "P1",
+  "repeat_max_error": 0.0
+}

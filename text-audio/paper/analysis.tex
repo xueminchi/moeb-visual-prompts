@@ -1,0 +1,71 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[left=0.86in,right=0.86in,top=0.8in,bottom=0.80in,headheight=15pt,headsep=12pt,footskip=25pt]{geometry}
+\usepackage{microtype,graphicx,booktabs,amsmath,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{142F43}
+\definecolor{tone}{HTML}{486276}
+\definecolor{teal}{HTML}{056D82}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Task instructions and retrieval quality},pdfauthor={MOEB contributor experiment}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.105}
+\renewcommand{\paragraph}[1]{\par\noindent\textbf{#1}\enspace}
+\newcommand{\heading}[2]{{\sffamily\bfseries\color{teal}\fontsize{9pt}{11pt}\selectfont #1\par}\vspace{1pt}{\sffamily\bfseries\fontsize{21pt}{24pt}\selectfont #2\par}\vspace{3pt}}
+\newcommand{\capline}[2]{\par{\small\color{tone}\textbf{\color{teal}#1.}\enspace #2\par}}
+\newcommand{\tabfile}[1]{\par\begingroup\fontsize{9.6}{11.5}\selectfont\centering\setlength{\tabcolsep}{5.4pt}\input{#1.tex}\par\endgroup}
+\newcommand{\block}[1]{\par\vspace{4pt}{\large\sffamily\bfseries #1\par}\vspace{-1pt}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\sffamily\color{tone}MOEB\enspace / \enspace PROMPT SENSITIVITY}
+\rhead{\small\sffamily\color{tone}Retrieval experiments \enspace $\cdot$ \enspace 18 December 2026}
+\lfoot{\small\sffamily\color{tone}Contributor analysis \enspace / \enspace \href{https://github.com/embeddings-benchmark/mteb/issues/5363}{MTEB issue \#5363}}
+\rfoot{\small\sffamily\color{tone}\thepage\enspace / \enspace 4}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\emergencystretch}{1em}
+\begin{document}
+\color{ink}\raggedbottom
+\heading{01\quad MAIN RESULT}{Do task instructions improve retrieval?}
+\input{section.tex}
+\paragraph{Scope.}
+The default depended on the wrapper. EmbeddingGemma~2 used \texttt{fact checking} for SciFact and ArguAna and \texttt{search result} for the other ten tasks. In the earlier visual study, Qwen3-VL-Embedding-2B received identical inputs under its default and the primary sentence.
+\vfill
+\includegraphics[width=\linewidth]{instruction_effects.pdf}
+\capline{Figure 1}{EmbeddingGemma~2 on text queries. Circles and diamonds show changes from an empty instruction slot. The right column directly compares the primary sentence with the native default. Bars and brackets show paired, pointwise 95\% bootstrap intervals. Bold estimates have intervals that exclude zero. Positive values favor the first condition in each difference.}
+\newpage
+\heading{02\quad QUERY REPRESENTATIONS}{What changes when the wording changes?}
+\includegraphics[width=\linewidth]{shift_and_ranking.pdf}
+\capline{Figure 2}{Panel A compares the primary sentence with the empty slot. Each point is a task. Panel B compares the primary sentence with a one-verb substitution. Open markers measure changes at rank one. Filled markers measure a change in the set of ten retrieved items, regardless of order. These events need not occur together.}
+\vfill
+\block{Scores and wording sensitivity}
+\tabfile{scores}
+\capline{Table 1}{Scores are mean nDCG@10 multiplied by 100. Range is the spread of the four sentence means. Shift is the mean cosine distance between primary-sentence and empty-slot query embeddings. $J_{10}$ is mean top-ten Jaccard similarity after the verb change. The Docs column counts all candidate items.}
+\paragraph{Interpretation.}
+For MS COCO, changing the verb from “Identify” to “Retrieve” replaced at least one top-ten candidate for 79.1\% of queries, while the first result changed for 13.9\%. Removing queries tied at ranks 10 and 11 in either condition moved the top-ten change rate by less than 0.4 percentage points on every task. Many items lack judgments, so a change in membership alone does not establish a change in relevance.
+\newpage
+\heading{03\quad AUDIO AND NEGATIVE CONTROLS}{Instruction effects depend on the interface}
+\block{Text queries and audio candidates}
+\tabfile{hits}
+\capline{Table 2}{EmbeddingGemma~2 on the three text-to-audio tasks. Hit@5 is the percentage of queries with a labeled positive in the first five results. Brackets give paired 95\% intervals in percentage points.}
+\paragraph{Metric check.}
+The native default also led on Hit@5, the primary metric for these audio tasks. On AudioCaps, excluding all occurrences of repeated captions left 4,076 queries. The nDCG@10 difference between sentence and default changed from $-1.33$ to $-1.31$ points. Grouping queries connected by either a shared caption or a shared positive clip gave an interval of $[-2.07,-0.58]$ on the full set.
+\vfill
+\block{Audio queries and text candidates}
+\tabfile{reverse}
+\capline{Table 3}{Matched reverse-direction diagnostic. Scores are nDCG@10 points. Changed is the percentage of queries with different top-ten membership after a verb substitution.}
+\paragraph{Reversing the pairs.}
+We inverted the same relevance edges, merged identical caption strings and retained every linked positive. This produced 2,321 audio queries. The empty slot had the highest mean on each collection, narrowly ahead of the default. The primary sentence trailed the default on all three, with a pointwise interval crossing zero on MACS. The diagnostic used “Find the caption that matches the given audio clip.” Its scores are specific to the derived galleries and should be kept separate from official audio-to-text results.
+\vfill
+\block{Metadata edits and literal prefixes}
+\tabfile{pipeline}
+\capline{Table 4}{CLIP ViT-B/32 and CLAP HTSAT-unfused. Native, Prefix and their changes use nDCG@10 points. Shift and Changed compare the literal prefix with the native input.}
+\paragraph{Input check.}
+Changing only prompt metadata left embeddings and rankings unchanged in these wrappers. Prepending the instruction to the query text changed the input. On AudioCaps, this lowered CLAP by 3.56 points and changed 94.1\% of top-ten sets. All prefixed audio captions fit the text window. Excluding 15 potentially truncated image queries preserved the direction of the CLIP results. This control isolates a difference in how prompts reach the model.
+\newpage
+\heading{04\quad PROTOCOL AND ROBUSTNESS}{Model controls and estimation}
+\block{Query-side adapter and prefix controls}
+\tabfile{adapter}
+\capline{Table 5}{Jina Embeddings v5 Omni. Native shows nDCG@10 points. The other columns show differences from that score after dropping the \texttt{Query:} prefix, switching the retrieval adapter to text matching, or doing both. The document side always used retrieval. Both models scored highest with their original retrieval setup on all 12 tasks.}
+\input{methods.tex}
+\paragraph{Checks and limitations.}
+We kept all 1,406 ArguAna queries, including five whose only labeled positive is absent from the corpus. Removing those five changes the sentence-minus-empty difference from $-7.62$ to $-7.65$ points. We excluded identical query and document IDs on ArguAna. For the six new tasks we verified rendered query tokens and repeated the primary sentence independently. All 12,049 ordered top-ten lists matched on repeat. Visual evidence comes from the earlier six-task study. These tasks were selected for coverage and access. Scores are conditional on the specified checkpoints, templates, labels and wrappers.
+\vfill
+{\small\color{tone}\textbf{Sources.} \href{https://github.com/xueminchi/moeb-visual-prompts/tree/f9608558609dca1ce123e8050ec645433c358295}{Visual study and original protocol}\quad$\cdot$\quad \href{https://github.com/embeddings-benchmark/mteb/tree/50c192ae19d401061fc396332f4f979d5b65e5bc}{MTEB task definitions}\quad$\cdot$\quad \href{https://huggingface.co/google/embeddinggemma-2/tree/914f7f89142e33e77833254d9c9b90c3cef7303b}{EmbeddingGemma 2}\par}
+\end{document}

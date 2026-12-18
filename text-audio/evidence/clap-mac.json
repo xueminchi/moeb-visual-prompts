@@ -1,0 +1,67 @@
+{
+  "model": "laion/clap-htsat-unfused",
+  "revision": "8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a",
+  "task": "MACST2ARetrieval.v2",
+  "dataset": {
+    "path": "mteb/MACS_t2a",
+    "revision": "8fc9588704d45687b0f36fd5baf772ce03ec93ac"
+  },
+  "n": 384,
+  "m": 393,
+  "ignore_same_id": false,
+  "n_shared_ids": 0,
+  "labels": {
+    "1": 393
+  },
+  "duplicate_queries": 0,
+  "gallery_hash": "81c79c659265ed077d2ed08ea196cdbd8dca286380190fdebe21057b3a1b94d2",
+  "arms": {
+    "D": {
+      "prompt": "",
+      "ndcg": 0.22642464093896963,
+      "hit5": 0.2838541666666667,
+      "boundary_ties": 0
+    },
+    "P1": {
+      "prompt": "Find the audio clip that matches the given caption.",
+      "ndcg": 0.22642464093896963,
+      "hit5": 0.2838541666666667,
+      "boundary_ties": 0
+    },
+    "P2": {
+      "prompt": "Retrieve the audio clip that matches the given caption.",
+      "ndcg": 0.22642464093896963,
+      "hit5": 0.2838541666666667,
+      "boundary_ties": 0
+    },
+    "P3": {
+      "prompt": "Given the caption, find the matching audio clip.",
+      "ndcg": 0.22642464093896963,
+      "hit5": 0.2838541666666667,
+      "boundary_ties": 0
+    },
+    "P4": {
+      "prompt": "Which audio clip best matches this caption?",
+      "ndcg": 0.22642464093896963,
+      "hit5": 0.2838541666666667,
+      "boundary_ties": 0
+    },
+    "prefix": {
+      "prompt": "",
+      "ndcg": 0.21319663838906666,
+      "hit5": 0.2421875,
+      "boundary_ties": 0
+    }
+  },
+  "versions": {
+    "torch": "2.10.0",
+    "numpy": "2.5.5",
+    "datasets": "4.1.1",
+    "transformers": "5.27.1",
+    "sentence-transformers": "6.3.0",
+    "pytrec-eval-terrier": "0.5.11"
+  },
+  "repeated": "P1",
+  "repeat_max_error": 0.0,
+  "max_prefix_len": 40
+}

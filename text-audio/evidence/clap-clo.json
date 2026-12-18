@@ -1,0 +1,67 @@
+{
+  "model": "laion/clap-htsat-unfused",
+  "revision": "8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a",
+  "task": "ClothoT2ARetrieval.v2",
+  "dataset": {
+    "path": "mteb/clotho_t2a_v2",
+    "revision": "b2cd4afaed3837d95fdcded92822171940b21fe3"
+  },
+  "n": 5225,
+  "m": 1045,
+  "ignore_same_id": false,
+  "n_shared_ids": 0,
+  "labels": {
+    "1": 5225
+  },
+  "duplicate_queries": 0,
+  "gallery_hash": "b0c30b90676c0e4daf15f9079cfb103fe265e34841f6a80d712c8433a0247e18",
+  "arms": {
+    "D": {
+      "prompt": "",
+      "ndcg": 0.32860787537086644,
+      "hit5": 0.4036363636363636,
+      "boundary_ties": 0
+    },
+    "P1": {
+      "prompt": "Find the audio clip that matches the given caption.",
+      "ndcg": 0.32860787537086644,
+      "hit5": 0.4036363636363636,
+      "boundary_ties": 0
+    },
+    "P2": {
+      "prompt": "Retrieve the audio clip that matches the given caption.",
+      "ndcg": 0.32860787537086644,
+      "hit5": 0.4036363636363636,
+      "boundary_ties": 0
+    },
+    "P3": {
+      "prompt": "Given the caption, find the matching audio clip.",
+      "ndcg": 0.32860787537086644,
+      "hit5": 0.4036363636363636,
+      "boundary_ties": 0
+    },
+    "P4": {
+      "prompt": "Which audio clip best matches this caption?",
+      "ndcg": 0.32860787537086644,
+      "hit5": 0.4036363636363636,
+      "boundary_ties": 0
+    },
+    "prefix": {
+      "prompt": "",
+      "ndcg": 0.328069949635491,
+      "hit5": 0.3936842105263158,
+      "boundary_ties": 0
+    }
+  },
+  "versions": {
+    "torch": "2.10.0",
+    "numpy": "2.5.5",
+    "datasets": "4.1.1",
+    "transformers": "5.27.1",
+    "sentence-transformers": "6.3.0",
+    "pytrec-eval-terrier": "0.5.11"
+  },
+  "repeated": "P1",
+  "repeat_max_error": 0.0,
+  "max_prefix_len": 47
+}

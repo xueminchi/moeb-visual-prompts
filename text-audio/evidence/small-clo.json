@@ -1,0 +1,66 @@
+{
+  "model": "jinaai/jina-embeddings-v5-omni-small",
+  "revision": "dfdcc361ec47c69a5afcd81e4bd148abb9d0568e",
+  "task": "ClothoT2ARetrieval.v2",
+  "dataset": {
+    "path": "mteb/clotho_t2a_v2",
+    "revision": "b2cd4afaed3837d95fdcded92822171940b21fe3"
+  },
+  "n": 5225,
+  "m": 1045,
+  "ignore_same_id": false,
+  "n_shared_ids": 0,
+  "labels": {
+    "1": 5225
+  },
+  "duplicate_queries": 0,
+  "gallery_hash": "700f4ac021a776eae8155cf5aae0bd37af8ab3c211a5719a97b26b5f27fe1dba",
+  "arms": {
+    "D": {
+      "prompt": [
+        "retrieval",
+        "Query: "
+      ],
+      "ndcg": 0.21920902823449068,
+      "hit5": 0.261244019138756,
+      "boundary_ties": 0
+    },
+    "no_prefix": {
+      "prompt": [
+        "retrieval",
+        ""
+      ],
+      "ndcg": 0.21189877888617403,
+      "hit5": 0.26066985645933016,
+      "boundary_ties": 0
+    },
+    "matching": {
+      "prompt": [
+        "text-matching",
+        "Query: "
+      ],
+      "ndcg": 0.19333513959384588,
+      "hit5": 0.2292822966507177,
+      "boundary_ties": 0
+    },
+    "both": {
+      "prompt": [
+        "text-matching",
+        ""
+      ],
+      "ndcg": 0.16523036798193488,
+      "hit5": 0.19980861244019138,
+      "boundary_ties": 0
+    }
+  },
+  "versions": {
+    "torch": "2.10.0",
+    "numpy": "2.5.5",
+    "datasets": "4.1.1",
+    "transformers": "5.27.1",
+    "sentence-transformers": "6.3.0",
+    "pytrec-eval-terrier": "0.5.11"
+  },
+  "repeated": "D",
+  "repeat_max_error": 0.0
+}

@@ -1,0 +1,19 @@
+{
+  "key": "au",
+  "part": 1,
+  "count": 2,
+  "n": 883,
+  "m": 4201,
+  "omitted": 0,
+  "merged": 210,
+  "gallery_hash": "3e10fac54cccc5af98b03eeccf2d61998ae8f8bd7460ed6fe298371b57259a53",
+  "prompts": {
+    "D": "search result",
+    "P0": "",
+    "P1": "Find the caption that matches the given audio clip.",
+    "P2": "Retrieve the caption that matches the given audio clip.",
+    "P3": "Given the audio clip, find the matching caption.",
+    "P4": "Which caption best matches this audio clip?"
+  },
+  "repeat_max_error": 0.0
+}

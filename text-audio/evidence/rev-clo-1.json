@@ -1,0 +1,19 @@
+{
+  "key": "clo",
+  "part": 1,
+  "count": 3,
+  "n": 1045,
+  "m": 5225,
+  "omitted": 0,
+  "merged": 0,
+  "gallery_hash": "27b80592a195d081ea752f6f6e3620483d43d1743097472b8d3f516e4cb7d332",
+  "prompts": {
+    "D": "search result",
+    "P0": "",
+    "P1": "Find the caption that matches the given audio clip.",
+    "P2": "Retrieve the caption that matches the given audio clip.",
+    "P3": "Given the audio clip, find the matching caption.",
+    "P4": "Which caption best matches this audio clip?"
+  },
+  "repeat_max_error": 0.0
+}

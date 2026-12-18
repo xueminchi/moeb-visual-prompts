@@ -1,0 +1,68 @@
+{
+  "audio_query": {
+    "n_query": 4411,
+    "n_queries": 4411,
+    "same_order": true,
+    "same_pairs": true
+  },
+  "sci": {
+    "doc_n": 5183,
+    "n": 300,
+    "distinct": 300,
+    "missing": 0,
+    "multigold": 23,
+    "max_q_chars": 204,
+    "n_empty": 0,
+    "n_doc_no_hit": 4900
+  },
+  "nf": {
+    "doc_n": 3633,
+    "n": 323,
+    "distinct": 323,
+    "missing": 0,
+    "multigold": 300,
+    "max_q_chars": 72,
+    "n_empty": 0,
+    "n_doc_no_hit": 505
+  },
+  "arg": {
+    "doc_n": 8674,
+    "n": 1406,
+    "distinct": 1298,
+    "missing": 5,
+    "multigold": 0,
+    "max_q_chars": 5500,
+    "n_empty": 0,
+    "n_doc_no_hit": 7273
+  },
+  "mac": {
+    "doc_n": 393,
+    "n": 384,
+    "distinct": 384,
+    "missing": 0,
+    "multigold": 6,
+    "max_q_chars": 152,
+    "n_empty": 0,
+    "n_doc_no_hit": 0
+  },
+  "au": {
+    "doc_n": 883,
+    "n": 4411,
+    "distinct": 4201,
+    "missing": 0,
+    "multigold": 0,
+    "max_q_chars": 210,
+    "n_empty": 0,
+    "n_doc_no_hit": 0
+  },
+  "clo": {
+    "doc_n": 1045,
+    "n": 5225,
+    "distinct": 5225,
+    "missing": 0,
+    "multigold": 0,
+    "max_q_chars": 141,
+    "n_empty": 0,
+    "n_doc_no_hit": 0
+  }
+}

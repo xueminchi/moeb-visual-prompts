@@ -1,0 +1,19 @@
+{
+  "key": "mac",
+  "part": 0,
+  "count": 1,
+  "n": 393,
+  "m": 384,
+  "omitted": 0,
+  "merged": 0,
+  "gallery_hash": "2886487f293318ef992a22e8b752e78fc1f72d9fba84155ad23285fa869ec0e6",
+  "prompts": {
+    "D": "search result",
+    "P0": "",
+    "P1": "Find the caption that matches the given audio clip.",
+    "P2": "Retrieve the caption that matches the given audio clip.",
+    "P3": "Given the audio clip, find the matching caption.",
+    "P4": "Which caption best matches this audio clip?"
+  },
+  "repeat_max_error": 0.0
+}

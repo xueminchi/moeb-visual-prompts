@@ -1,0 +1,23 @@
+{
+  "study":"MOEB #5363 independent COCOModalEquiv probe 2026-12-24; exploratory, following external aggregate results",
+  "model":"google/embeddinggemma-2",
+  "data_sha":"8f0d56ee81cb60167d956f2eff75f1a719e4787b",
+  "tasks":{"i2t":"I2T","i2a_h":"I2AHuman","i2a_s":"I2ATTS","t2i":"T2I","a2i_h":"A2IHuman","a2i_s":"A2ITTS"},
+  "image_queries":[
+    "Find the caption that describes this image.",
+    "Retrieve the caption that describes this image.",
+    "Which caption best matches this image?",
+    "Given this image, find the corresponding caption."
+  ],
+  "caption_queries":[
+    "Find the image described by the caption.",
+    "Retrieve the image described by the caption.",
+    "Which image best matches this caption?",
+    "Given this caption, find the corresponding image."
+  ],
+  "arms":{"D":"native MTEB query instruction", "E":"empty slot, template retained", "G":"generic", "S":"insert spoken before caption", "W":"insert written before caption"},
+  "scoring":"No query cache. Only override query instruction, full fixed gallery, nDCG@10 x100, one positive per ID. Native document and query template, text first. Tie break by descending document ID.",
+  "primary":"S1 minus G1, by target text, human speech, TTS for image queries; and both speech contrasts minus the text contrast on matched image IDs. Family of five, two-sided paired random sign flips with Holm adjustment; 95% paired percentile bootstrap intervals, gallery fixed.",
+  "secondary":"D vs each direction's metadata prompt family (G for text, S for audio) and E. All 4 prompt pairs and mean contrast. W as another adjective control. Reverse directions. Cosine shift, top10 sets, positive rank, margin, per-ID counts. Paired by aligned source ID. No pooling. Repeated S1 and a batch-size perturbation for numerical checks.",
+  "seed":5363, "bootstrap":20000
+}

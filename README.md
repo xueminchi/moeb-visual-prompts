@@ -1,5 +1,9 @@
 # Do task instructions improve retrieval?
 
+**[COCOModalEquiv · Six matched directions](coco-modal-equiv)** · On 120 shared images, four task sentences beat EmbeddingGemma 2’s default for both human and synthetic speech. All four still did after removing “spoken”. Adding the word changed mean nDCG@10 by −0.14 and +0.36 points, respectively.
+
+[Paired plot](coco-modal-equiv/figures/spoken_pairs.png) · [Six-direction figure](coco-modal-equiv/figures/coco_spoken.pdf) · [Prompts and results](coco-modal-equiv/results/conditions.csv) · [Offline replay](coco-modal-equiv#cpu-replay)
+
 **[Text and audio extension · 12 tasks](text-audio)** · We added three text and three audio galleries to the six visual tasks. Across 46,621 text queries, EmbeddingGemma 2’s MTEB default had the highest mean nDCG@10 on every task among the tested prompts. On Clotho v2, replacing *Find* with *Retrieve* changed the top-ten set for 77.2% of queries while the mean moved by just +0.0004.
 
 [Four-page analysis](text-audio/paper/analysis.pdf) · [Figures and LaTeX](text-audio/paper) · [Task scores](text-audio/results/main.csv) · [Reproduce all 12 tasks on CPU](text-audio#reproduce-the-paper-from-observations)

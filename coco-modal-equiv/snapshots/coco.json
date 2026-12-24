@@ -1,0 +1,196 @@
+{
+  "id": "mteb/coco-modality-equivalence",
+  "sha": "8f0d56ee81cb60167d956f2eff75f1a719e4787b",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+      "size": 2504
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "f467abd7edb2c08f8d6723d742546410844462dd",
+      "size": 5959
+    },
+    {
+      "rfilename": "a2i_h-corpus/test-00000-of-00001.parquet",
+      "blobId": "dd4acd9e7d245b9c6bf2be38f8f59fa058831d3a",
+      "size": 19008169,
+      "lfs": {
+        "sha256": "5edb6b7c2a565de398f749f856ebee82fab3cd0bd4fe43b6eda573c148b6e447",
+        "size": 19008169,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "a2i_h-qrels/test-00000-of-00001.parquet",
+      "blobId": "e00fba57efad46caf98f71a166395abb78e549d6",
+      "size": 3793,
+      "lfs": {
+        "sha256": "16a5759efabdbdce7ca8a66d8396fb00d9a887286bebfac37231c4e38a2560c5",
+        "size": 3793,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "a2i_h-queries/test-00000-of-00001.parquet",
+      "blobId": "7ee01086bb7b543804609c2f949b8ce2c7593155",
+      "size": 16308028,
+      "lfs": {
+        "sha256": "67d0538aba12c8b855a2a7a3d84f55697ea974f7557a581850f6c7b1464cb29c",
+        "size": 16308028,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "a2i_s-corpus/test-00000-of-00001.parquet",
+      "blobId": "dd4acd9e7d245b9c6bf2be38f8f59fa058831d3a",
+      "size": 19008169,
+      "lfs": {
+        "sha256": "5edb6b7c2a565de398f749f856ebee82fab3cd0bd4fe43b6eda573c148b6e447",
+        "size": 19008169,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "a2i_s-qrels/test-00000-of-00001.parquet",
+      "blobId": "e00fba57efad46caf98f71a166395abb78e549d6",
+      "size": 3793,
+      "lfs": {
+        "sha256": "16a5759efabdbdce7ca8a66d8396fb00d9a887286bebfac37231c4e38a2560c5",
+        "size": 3793,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "a2i_s-queries/test-00000-of-00001.parquet",
+      "blobId": "73f969a91fdcd176546380dd3e471398c2382724",
+      "size": 13689183,
+      "lfs": {
+        "sha256": "93d7f4c9bda4eadde8f30d24e0d38722ee7f283b0b9a7cea5dc05c1a6cc73095",
+        "size": 13689183,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "i2a_h-corpus/test-00000-of-00001.parquet",
+      "blobId": "2ee228081cdfc02d504588d3c0f92729ca382a1d",
+      "size": 16308073,
+      "lfs": {
+        "sha256": "90537a1b218f843775111d18fdacbee9f3b921b82f4e82c551bba086d112b178",
+        "size": 16308073,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "i2a_h-qrels/test-00000-of-00001.parquet",
+      "blobId": "4615820d75725ed429b642e0bbc7f4df91e6b449",
+      "size": 3838,
+      "lfs": {
+        "sha256": "4ef6e830bb8cda67287c24b75d43950b3adf31db1ab2b1994b4655086daed010",
+        "size": 3838,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "i2a_h-queries/test-00000-of-00001.parquet",
+      "blobId": "dd4acd9e7d245b9c6bf2be38f8f59fa058831d3a",
+      "size": 19008169,
+      "lfs": {
+        "sha256": "5edb6b7c2a565de398f749f856ebee82fab3cd0bd4fe43b6eda573c148b6e447",
+        "size": 19008169,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "i2a_s-corpus/test-00000-of-00001.parquet",
+      "blobId": "517149e91556d06070e8e9fc2479dfc1b09e39f2",
+      "size": 13689228,
+      "lfs": {
+        "sha256": "ed2d6e5a313e320d7a3058a43d56f8115d3f37068038ec63a4802fe3aed7299a",
+        "size": 13689228,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "i2a_s-qrels/test-00000-of-00001.parquet",
+      "blobId": "aa6a163354c049608847836cb6a91c963b3e1af4",
+      "size": 3838,
+      "lfs": {
+        "sha256": "01ae7eb8fc4527a351ee7c67e738882bf5092d007760cf0cc7bda2f7c38c5dab",
+        "size": 3838,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "i2a_s-queries/test-00000-of-00001.parquet",
+      "blobId": "dd4acd9e7d245b9c6bf2be38f8f59fa058831d3a",
+      "size": 19008169,
+      "lfs": {
+        "sha256": "5edb6b7c2a565de398f749f856ebee82fab3cd0bd4fe43b6eda573c148b6e447",
+        "size": 19008169,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "i2t-corpus/test-00000-of-00001.parquet",
+      "blobId": "e7ca319d83faed78b3b0301f67ecadf3167efa08",
+      "size": 7056,
+      "lfs": {
+        "sha256": "3821472105fc62835569fa4e1aa647ca9b1a3a7814ece396d0d3c5b227612c33",
+        "size": 7056,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "i2t-qrels/test-00000-of-00001.parquet",
+      "blobId": "e00fba57efad46caf98f71a166395abb78e549d6",
+      "size": 3793,
+      "lfs": {
+        "sha256": "16a5759efabdbdce7ca8a66d8396fb00d9a887286bebfac37231c4e38a2560c5",
+        "size": 3793,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "i2t-queries/test-00000-of-00001.parquet",
+      "blobId": "dd4acd9e7d245b9c6bf2be38f8f59fa058831d3a",
+      "size": 19008169,
+      "lfs": {
+        "sha256": "5edb6b7c2a565de398f749f856ebee82fab3cd0bd4fe43b6eda573c148b6e447",
+        "size": 19008169,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "t2i-corpus/test-00000-of-00001.parquet",
+      "blobId": "dd4acd9e7d245b9c6bf2be38f8f59fa058831d3a",
+      "size": 19008169,
+      "lfs": {
+        "sha256": "5edb6b7c2a565de398f749f856ebee82fab3cd0bd4fe43b6eda573c148b6e447",
+        "size": 19008169,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "t2i-qrels/test-00000-of-00001.parquet",
+      "blobId": "e00fba57efad46caf98f71a166395abb78e549d6",
+      "size": 3793,
+      "lfs": {
+        "sha256": "16a5759efabdbdce7ca8a66d8396fb00d9a887286bebfac37231c4e38a2560c5",
+        "size": 3793,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "t2i-queries/test-00000-of-00001.parquet",
+      "blobId": "e7ca319d83faed78b3b0301f67ecadf3167efa08",
+      "size": 7056,
+      "lfs": {
+        "sha256": "3821472105fc62835569fa4e1aa647ca9b1a3a7814ece396d0d3c5b227612c33",
+        "size": 7056,
+        "pointerSize": 129
+      }
+    }
+  ]
+}
